@@ -410,7 +410,11 @@ function ccEnqueue(path,body,overlay){
   if(overlay&&body.id){const ov=ccOverlay();ov[body.id]=Object.assign(ov[body.id]||{},overlay,{ts:new Date().toISOString()});delete ov[body.id].syncedAt;LS.set("cc_overlay",ov);}
   ccStatusPill(); setTimeout(ccSync,50); return qid;
 }
+/* 2026-11-29: swipes go to the permanent chowa-relay Worker (fixed URL, always up). The box pulls them from there
+   (relay_pull.py), so a dead tunnel or a sleeping box can no longer lose a swipe. */
+const CC_RELAY="https://chowa-relay.arinouri.workers.dev";
 async function ccBoxUrl(){
+  if(CC_RELAY && !CC_RELAY.startsWith("__")) return CC_RELAY.replace(/\/$/,"");
   try{const r=await fetch("url.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();return (j.url||"").replace(/\/$/,"");}catch(e){return "";}
 }
 const CC_STATE_REPO="arinouri/chowa-clips-state";   // legacy GitHub relay: no longer used for delivery (the box ingest of it broke on 2026-11-22)
