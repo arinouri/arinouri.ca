@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T05:19:08+00:00",
+ "generated": "2026-11-29T05:11:59+00:00",
  "clips": [
   {
    "id": "2026-11-23_rawfish/f_firstbite.mp4",
@@ -4355,7 +4355,7 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-11-28",
+  "today": "2026-11-29",
   "today_count": 0,
   "today_met": false,
   "current": 0,
@@ -4365,20 +4365,12 @@
   "days_to_reward": 7,
   "cycle_days": [
    {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "dow": "S",
     "count": 0,
     "met": false,
     "today": true,
     "future": false
-   },
-   {
-    "date": "2026-11-29",
-    "dow": "S",
-    "count": 0,
-    "met": false,
-    "today": false,
-    "future": true
    },
    {
     "date": "2026-11-30",
@@ -4419,16 +4411,17 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2026-12-05",
+    "dow": "S",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-11-22",
-    "dow": "Sun",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-11-23",
     "dow": "Mon",
@@ -4467,6 +4460,13 @@
    {
     "date": "2026-11-28",
     "dow": "Sat",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-11-29",
+    "dow": "Sun",
     "count": 0,
     "met": false,
     "today": true
