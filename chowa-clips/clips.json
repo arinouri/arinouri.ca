@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T08:17:47+00:00",
+ "generated": "2026-11-29T09:17:44+00:00",
  "clips": [
   {
    "id": "2026-11-23_rawfish/f_firstbite.mp4",
@@ -24,31 +24,6 @@
    "state": "yes",
    "media": "media/121a6eab6bca.1080.mp4",
    "thumb": "media/thumbs/121a6eab6bca.jpg",
-   "hosted": true
-  },
-  {
-   "id": "2026-11-23_rawfish/f_ariangag.mp4",
-   "folder": "2026-11-23_rawfish",
-   "file": "f_ariangag.mp4",
-   "kind": "short",
-   "status": "pending",
-   "title": "f ariangag",
-   "caption": "",
-   "hashtags": "",
-   "hook": "",
-   "info": "",
-   "note": "",
-   "edited": 0,
-   "feedback_reasons": [],
-   "feedback_text": "",
-   "feedback_at": "",
-   "slug": "fariangag",
-   "dupes": [],
-   "updated_at": "2026-11-23T01:20:07-05:00",
-   "vid": "c7d4f3a4a602",
-   "state": "pending",
-   "media": "media/c7d4f3a4a602.mp4",
-   "thumb": "media/thumbs/c7d4f3a4a602.jpg",
    "hosted": true
   },
   {
@@ -4356,7 +4331,7 @@
   "goal": 3,
   "timezone": "America/Toronto",
   "today": "2026-11-29",
-  "today_count": 0,
+  "today_count": 1,
   "today_met": false,
   "current": 0,
   "best": 2,
@@ -4367,7 +4342,7 @@
    {
     "date": "2026-11-29",
     "dow": "S",
-    "count": 0,
+    "count": 1,
     "met": false,
     "today": true,
     "future": false
@@ -4467,7 +4442,7 @@
    {
     "date": "2026-11-29",
     "dow": "Sun",
-    "count": 0,
+    "count": 1,
     "met": false,
     "today": true
    }
@@ -4491,12 +4466,12 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 467,
-  "clip_id": "2026-11-23_rawfish/f_firstbite.mp4",
-  "prev_status": "approved",
-  "new_status": "posted",
-  "ts": "2026-11-27T21:04:56-05:00",
+  "id": 468,
+  "clip_id": "2026-11-23_rawfish/f_ariangag.mp4",
+  "prev_status": "pending",
+  "new_status": "rejected",
+  "ts": "2026-11-29T03:27:40-05:00",
   "undone": 0,
-  "meta": ""
+  "meta": "{\"reasons\": [], \"feedback\": \"please put the part of arian gagging. its the first clip it needs to not start soo soon\"}"
  }
 }
