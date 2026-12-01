@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T20:31:02+00:00",
+ "generated": "2026-12-01T23:20:44+00:00",
  "clips": [
   {
    "id": "2026-12-01_recut/f_ariangag_r2.mp4",
@@ -781,7 +781,7 @@
    "folder": "2026-11-19_pirate",
    "file": "minecraft_villagers.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "kicking it with the villagers",
    "caption": "",
    "hashtags": "#chowaobby #minecraft #twitchclips #gaming",
@@ -794,7 +794,7 @@
    "feedback_at": "",
    "slug": "minecraftvillagers",
    "dupes": [],
-   "updated_at": "2026-11-29T20:26:51-05:00",
+   "updated_at": "2026-12-01T18:17:26-05:00",
    "vid": "bd64327903dd",
    "state": "yes",
    "media": "media/bd64327903dd.1080.mp4",
@@ -3991,11 +3991,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 527,
-  "clip_id": "2026-11-23_rawfish/fn_aimbot.mp4",
+  "id": 528,
+  "clip_id": "2026-11-19_pirate/minecraft_villagers.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-01T15:21:32-05:00",
+  "ts": "2026-12-01T18:17:26-05:00",
   "undone": 0,
   "meta": ""
  }
