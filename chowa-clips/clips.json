@@ -1,6 +1,31 @@
 {
- "generated": "2026-12-02T19:12:38+00:00",
+ "generated": "2026-12-02T20:34:55+00:00",
  "clips": [
+  {
+   "id": "2026-12-02_recut/f_ariangag_r3.mp4",
+   "folder": "2026-12-02_recut",
+   "file": "f_ariangag_r3.mp4",
+   "kind": "short",
+   "status": "pending",
+   "title": "arian, you're gonna gag",
+   "caption": "",
+   "hashtags": "#chowaobby #twitchclips #funny #streamer #rawfish #irl",
+   "hook": "\"arian, you're gonna gag\"",
+   "info": "(26.6s)\nNote: Re-cut of 2026-12-01_recut/f_ariangag_r2.mp4. A n: 'U need to include him gagging' — r2 ended at 0:18:45.6 and the tight crop left his head clipped at the top, so the napkin-gag in the background was easy to miss. This cut keeps the bite, holds the x=0 shot through the visible gag at 0:18:43–0:18:46, and follows him walking off. His eyes/cap stay cut off by the top of the IRL 720p frame (no more headroom in the source). Later recaps at 0:20:18 ('gagged all the way down the stairs') and 0:25:42 ('you heard him gagging while walking away') are talk-about-it, not a second on-camera gag, so they stay out.\nSource: https://www.twitch.tv/videos/2937880532 @ 0:18:20–0:18:35 + 0:18:39–0:18:51 (streamed 2026-11-22)\nQC: 1080x1920, 9.6MB, sheets/f_ariangag_r3.jpg; caption text from small.en + wset for the 18:45.6–18:51 gap (I'm gonna eat all the bites / if you're gonna puke); loudnorm -14 LUFS",
+   "note": "",
+   "edited": 0,
+   "feedback_reasons": [],
+   "feedback_text": "",
+   "feedback_at": "",
+   "slug": "fariangagr3",
+   "dupes": [],
+   "updated_at": "2026-12-02T15:34:51-05:00",
+   "vid": "ab655a9f125d",
+   "state": "pending",
+   "media": "media/ab655a9f125d.mp4",
+   "thumb": "media/thumbs/ab655a9f125d.jpg",
+   "hosted": true
+  },
   {
    "id": "2026-11-23_rawfish/f_firstbite.mp4",
    "folder": "2026-11-23_rawfish",
@@ -631,7 +656,7 @@
    "folder": "2026-11-19_pirate",
    "file": "evil_friends.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "you guys are evil, you need to go get some friends",
    "caption": "",
    "hashtags": "#chowaobby #leagueoflegends #aram #twitchclips",
@@ -644,7 +669,7 @@
    "feedback_at": "",
    "slug": "evilfriends",
    "dupes": [],
-   "updated_at": "2026-11-29T20:28:22-05:00",
+   "updated_at": "2026-12-02T15:22:17-05:00",
    "vid": "1dbe6578d825",
    "state": "yes",
    "media": "media/1dbe6578d825.1080.mp4",
@@ -3891,11 +3916,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 535,
-  "clip_id": "2026-11-19_pirate/shameless_stay.mp4",
+  "id": 536,
+  "clip_id": "2026-11-19_pirate/evil_friends.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-02T13:22:00-05:00",
+  "ts": "2026-12-02T15:22:17-05:00",
   "undone": 0,
   "meta": ""
  }
