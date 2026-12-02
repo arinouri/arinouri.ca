@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T23:20:44+00:00",
+ "generated": "2026-12-02T02:14:03+00:00",
  "clips": [
   {
    "id": "2026-12-01_recut/f_ariangag_r2.mp4",
@@ -256,7 +256,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_clickbait.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn clickbait",
    "caption": "",
    "hashtags": "",
@@ -269,7 +269,7 @@
    "feedback_at": "",
    "slug": "fnclickbait",
    "dupes": [],
-   "updated_at": "2026-11-29T20:12:40-05:00",
+   "updated_at": "2026-12-01T20:21:16-05:00",
    "vid": "b216b691fab3",
    "state": "yes",
    "media": "media/b216b691fab3.1080.mp4",
@@ -431,7 +431,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_pistol.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn pistol",
    "caption": "",
    "hashtags": "",
@@ -444,7 +444,7 @@
    "feedback_at": "",
    "slug": "fnpistol",
    "dupes": [],
-   "updated_at": "2026-11-29T20:16:41-05:00",
+   "updated_at": "2026-12-01T20:21:16-05:00",
    "vid": "6729dc3c6b90",
    "state": "yes",
    "media": "media/6729dc3c6b90.1080.mp4",
@@ -3991,11 +3991,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 528,
-  "clip_id": "2026-11-19_pirate/minecraft_villagers.mp4",
+  "id": 530,
+  "clip_id": "2026-11-23_rawfish/fn_pistol.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-01T18:17:26-05:00",
+  "ts": "2026-12-01T20:21:16-05:00",
   "undone": 0,
   "meta": ""
  }
