@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:11:42+00:00",
+ "generated": "2026-12-02T19:12:38+00:00",
  "clips": [
   {
    "id": "2026-11-23_rawfish/f_firstbite.mp4",
@@ -531,7 +531,7 @@
    "folder": "2026-11-19_pirate",
    "file": "shameless_stay.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "that was actually shameless",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #streamer #funny",
@@ -544,7 +544,7 @@
    "feedback_at": "",
    "slug": "shamelessstay",
    "dupes": [],
-   "updated_at": "2026-11-29T20:22:18-05:00",
+   "updated_at": "2026-12-02T13:22:00-05:00",
    "vid": "989704eaf390",
    "state": "yes",
    "media": "media/989704eaf390.1080.mp4",
@@ -3891,12 +3891,12 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 534,
-  "clip_id": "2026-12-01_recut/fan_birthday_r2.mp4",
-  "prev_status": "pending",
-  "new_status": "rejected",
-  "ts": "2026-12-02T11:11:40-05:00",
+  "id": 535,
+  "clip_id": "2026-11-19_pirate/shameless_stay.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-02T13:22:00-05:00",
   "undone": 0,
-  "meta": "{\"reasons\": [], \"feedback\": \"\"}"
+  "meta": ""
  }
 }
