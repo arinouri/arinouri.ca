@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T02:14:03+00:00",
+ "generated": "2026-12-02T05:13:05+00:00",
  "clips": [
   {
    "id": "2026-12-01_recut/f_ariangag_r2.mp4",
@@ -3855,7 +3855,7 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-01",
+  "today": "2026-12-02",
   "today_count": 0,
   "today_met": false,
   "current": 0,
@@ -3865,20 +3865,12 @@
   "days_to_reward": 7,
   "cycle_days": [
    {
-    "date": "2026-12-01",
-    "dow": "T",
-    "count": 0,
-    "met": false,
-    "today": true,
-    "future": false
-   },
-   {
     "date": "2026-12-02",
     "dow": "W",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-03",
@@ -3919,16 +3911,17 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2026-12-08",
+    "dow": "T",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-11-25",
-    "dow": "Wed",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-11-26",
     "dow": "Thu",
@@ -3967,6 +3960,13 @@
    {
     "date": "2026-12-01",
     "dow": "Tue",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-02",
+    "dow": "Wed",
     "count": 0,
     "met": false,
     "today": true
