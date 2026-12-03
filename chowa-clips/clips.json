@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T02:16:37+00:00",
+ "generated": "2026-12-03T05:15:29+00:00",
  "clips": [
   {
    "id": "2026-12-02_recut/f_ariangag_r3.mp4",
@@ -3780,9 +3780,9 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-02",
-  "today_count": 4,
-  "today_met": true,
+  "today": "2026-12-03",
+  "today_count": 0,
+  "today_met": false,
   "current": 1,
   "best": 2,
   "cycle_progress": 1,
@@ -3794,7 +3794,7 @@
     "dow": "W",
     "count": 4,
     "met": true,
-    "today": true,
+    "today": false,
     "future": false
    },
    {
@@ -3802,8 +3802,8 @@
     "dow": "T",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-04",
@@ -3848,13 +3848,6 @@
   ],
   "last7": [
    {
-    "date": "2026-11-26",
-    "dow": "Thu",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
-   {
     "date": "2026-11-27",
     "dow": "Fri",
     "count": 1,
@@ -3894,6 +3887,13 @@
     "dow": "Wed",
     "count": 4,
     "met": true,
+    "today": false
+   },
+   {
+    "date": "2026-12-03",
+    "dow": "Thu",
+    "count": 0,
+    "met": false,
     "today": true
    }
   ],
