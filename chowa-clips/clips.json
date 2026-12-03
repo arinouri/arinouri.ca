@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:15:32+00:00",
+ "generated": "2026-12-03T21:20:18+00:00",
  "clips": [
   {
    "id": "2026-12-02_recut/f_ariangag_r3.mp4",
@@ -831,7 +831,7 @@
    "folder": "2026-11-19_pirate",
    "file": "diego_minor.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i had a crush on diego",
    "caption": "",
    "hashtags": "#chowaobby #dora #twitchclips #funny",
@@ -844,7 +844,7 @@
    "feedback_at": "",
    "slug": "diegominor",
    "dupes": [],
-   "updated_at": "2026-11-29T20:29:54-05:00",
+   "updated_at": "2026-12-03T15:18:29-05:00",
    "vid": "ebcc54d9b974",
    "state": "yes",
    "media": "media/ebcc54d9b974.1080.mp4",
@@ -3916,11 +3916,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 540,
-  "clip_id": "2026-11-19_pirate/nerd_touch.mp4",
+  "id": 541,
+  "clip_id": "2026-11-19_pirate/diego_minor.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-03T11:21:46-05:00",
+  "ts": "2026-12-03T15:18:29-05:00",
   "undone": 0,
   "meta": ""
  }
