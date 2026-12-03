@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T21:20:18+00:00",
+ "generated": "2026-12-03T23:16:56+00:00",
  "clips": [
   {
    "id": "2026-12-02_recut/f_ariangag_r3.mp4",
@@ -106,7 +106,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_alphaquote.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn alphaquote",
    "caption": "",
    "hashtags": "",
@@ -119,7 +119,7 @@
    "feedback_at": "",
    "slug": "fnalphaquote",
    "dupes": [],
-   "updated_at": "2026-11-29T20:11:38-05:00",
+   "updated_at": "2026-12-03T18:15:04-05:00",
    "vid": "439753b3caa4",
    "state": "yes",
    "media": "media/439753b3caa4.1080.mp4",
@@ -3916,11 +3916,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 541,
-  "clip_id": "2026-11-19_pirate/diego_minor.mp4",
+  "id": 542,
+  "clip_id": "2026-11-23_rawfish/fn_alphaquote.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-03T15:18:29-05:00",
+  "ts": "2026-12-03T18:15:04-05:00",
   "undone": 0,
   "meta": ""
  }
