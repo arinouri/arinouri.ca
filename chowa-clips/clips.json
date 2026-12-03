@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T00:17:38+00:00",
+ "generated": "2026-12-03T02:16:37+00:00",
  "clips": [
   {
    "id": "2026-12-02_recut/f_ariangag_r3.mp4",
@@ -131,7 +131,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_botlobbies.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn botlobbies",
    "caption": "",
    "hashtags": "",
@@ -144,7 +144,7 @@
    "feedback_at": "",
    "slug": "fnbotlobbies",
    "dupes": [],
-   "updated_at": "2026-11-29T20:12:09-05:00",
+   "updated_at": "2026-12-02T20:24:00-05:00",
    "vid": "1f83e9607c05",
    "state": "yes",
    "media": "media/1f83e9607c05.1080.mp4",
@@ -3916,11 +3916,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 538,
-  "clip_id": "2026-11-19_pirate/faceplant_deny.mp4",
+  "id": 539,
+  "clip_id": "2026-11-23_rawfish/fn_botlobbies.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-02T18:20:16-05:00",
+  "ts": "2026-12-02T20:24:00-05:00",
   "undone": 0,
   "meta": ""
  }
