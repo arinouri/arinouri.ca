@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T20:34:55+00:00",
+ "generated": "2026-12-03T00:17:38+00:00",
  "clips": [
   {
    "id": "2026-12-02_recut/f_ariangag_r3.mp4",
@@ -631,7 +631,7 @@
    "folder": "2026-11-19_pirate",
    "file": "gamble_father.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i'm just like my father's daughter",
    "caption": "",
    "hashtags": "#chowaobby #storytime #twitchclips #funny",
@@ -644,7 +644,7 @@
    "feedback_at": "",
    "slug": "gamblefather",
    "dupes": [],
-   "updated_at": "2026-11-29T20:24:50-05:00",
+   "updated_at": "2026-12-02T18:20:16-05:00",
    "vid": "8985377ea82d",
    "state": "yes",
    "media": "media/8985377ea82d.1080.mp4",
@@ -756,7 +756,7 @@
    "folder": "2026-11-19_pirate",
    "file": "faceplant_deny.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "did you literally faceplant?",
    "caption": "",
    "hashtags": "#chowaobby #fortnite #twitchclips #funny",
@@ -769,7 +769,7 @@
    "feedback_at": "",
    "slug": "faceplantdeny",
    "dupes": [],
-   "updated_at": "2026-11-29T20:28:53-05:00",
+   "updated_at": "2026-12-02T18:20:16-05:00",
    "vid": "36f177423d58",
    "state": "yes",
    "media": "media/36f177423d58.1080.mp4",
@@ -3916,11 +3916,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 536,
-  "clip_id": "2026-11-19_pirate/evil_friends.mp4",
+  "id": 538,
+  "clip_id": "2026-11-19_pirate/faceplant_deny.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-02T15:22:17-05:00",
+  "ts": "2026-12-02T18:20:16-05:00",
   "undone": 0,
   "meta": ""
  }
