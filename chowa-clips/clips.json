@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T05:15:29+00:00",
+ "generated": "2026-12-03T17:15:32+00:00",
  "clips": [
   {
    "id": "2026-12-02_recut/f_ariangag_r3.mp4",
@@ -606,7 +606,7 @@
    "folder": "2026-11-19_pirate",
    "file": "nerd_touch.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "you haven't felt a woman's touch in ten years, my friend",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #gamergirl #funny",
@@ -619,7 +619,7 @@
    "feedback_at": "",
    "slug": "nerdtouch",
    "dupes": [],
-   "updated_at": "2026-11-29T20:24:19-05:00",
+   "updated_at": "2026-12-03T11:21:46-05:00",
    "vid": "6e34b496c8bc",
    "state": "yes",
    "media": "media/6e34b496c8bc.1080.mp4",
@@ -3916,11 +3916,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 539,
-  "clip_id": "2026-11-23_rawfish/fn_botlobbies.mp4",
+  "id": 540,
+  "clip_id": "2026-11-19_pirate/nerd_touch.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-02T20:24:00-05:00",
+  "ts": "2026-12-03T11:21:46-05:00",
   "undone": 0,
   "meta": ""
  }
