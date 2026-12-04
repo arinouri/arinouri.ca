@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:00:11+00:00",
+ "generated": "2026-12-04T14:12:15+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -36,7 +36,7 @@
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
    "hook": "\"did i leave an impression?\"",
-   "info": "(16.2s)\nSource: https://www.twitch.tv/videos/2948638164 @ 0:16:45–0:17:01 (streamed 2026-12-03)\nQC: 1080x1920, 6.9MB, sheets/dbd_impression.jpg; QC33 text 100% / timing 100% / recall 100% — PASS; synccheck [0.057] ok",
+   "info": "(15.3s)\nSource: https://www.twitch.tv/videos/2948638164 @ 0:16:46–0:17:01 (streamed 2026-12-03)\nQC: 1080x1920, 6.7MB, sheets/dbd_impression.jpg; QC33 text 14% / timing 100% / recall 21% — FAIL; synccheck [0.057] ok",
    "note": "",
    "edited": 0,
    "feedback_reasons": [],
@@ -45,10 +45,10 @@
    "slug": "dbdimpression",
    "dupes": [],
    "updated_at": "2026-12-04T08:16:50-05:00",
-   "vid": "d81a0500cd96",
+   "vid": "2b0d476c923a",
    "state": "pending",
-   "media": "media/d81a0500cd96.mp4",
-   "thumb": "media/thumbs/d81a0500cd96.jpg",
+   "media": "media/2b0d476c923a.mp4",
+   "thumb": "media/thumbs/2b0d476c923a.jpg",
    "hosted": true
   },
   {
@@ -111,7 +111,7 @@
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
    "hook": "\"maybe he has a crush on you, bro\"",
-   "info": "(18.2s)\nSource: https://www.twitch.tv/videos/2948638164 @ 1:26:33–1:26:39 + 1:27:00–1:27:08 + 1:27:35–1:27:39 (streamed 2026-12-03)\nQC: 1080x1920, 7.8MB, sheets/dbd_crush.jpg; QC33 text 97% / timing 100% / recall 96% — PASS; synccheck [0.058, 0.058, 0.058] ok",
+   "info": "(18.2s)\nSource: https://www.twitch.tv/videos/2948638164 @ 1:26:33–1:26:39 + 1:27:00–1:27:08 + 1:27:35–1:27:39 (streamed 2026-12-03)\nQC: 1080x1920, 7.8MB, sheets/dbd_crush.jpg; QC33 text 86% / timing 100% / recall 96% — FAIL; synccheck [0.058, 0.058, 0.058] ok",
    "note": "",
    "edited": 0,
    "feedback_reasons": [],
@@ -120,10 +120,10 @@
    "slug": "dbdcrush",
    "dupes": [],
    "updated_at": "2026-12-04T08:19:39-05:00",
-   "vid": "79c7f0a28c3e",
+   "vid": "8eb516a87040",
    "state": "pending",
-   "media": "media/79c7f0a28c3e.mp4",
-   "thumb": "media/thumbs/79c7f0a28c3e.jpg",
+   "media": "media/8eb516a87040.mp4",
+   "thumb": "media/thumbs/8eb516a87040.jpg",
    "hosted": true
   },
   {
@@ -161,7 +161,7 @@
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
    "hook": "\"and just like that, we did it\"",
-   "info": "(19.5s)\nSource: https://www.twitch.tv/videos/2948638164 @ 2:17:39–2:17:55 + 2:18:10–2:18:14 (streamed 2026-12-03)\nQC: 1080x1920, 9.1MB, sheets/dbd_firstescape.jpg; QC33 text 93% / timing 91% / recall 100% — PASS; synccheck [0.057, 0.057] ok",
+   "info": "(16.3s)\nSource: https://www.twitch.tv/videos/2948638164 @ 2:17:39–2:17:52 + 2:18:10–2:18:14 (streamed 2026-12-03)\nQC: 1080x1920, 7.3MB, sheets/dbd_firstescape.jpg; QC33 text 91% / timing 91% / recall 98% — PASS; synccheck [0.057, 0.057] ok",
    "note": "",
    "edited": 0,
    "feedback_reasons": [],
@@ -170,10 +170,10 @@
    "slug": "dbdfirstescape",
    "dupes": [],
    "updated_at": "2026-12-04T08:32:22-05:00",
-   "vid": "276e559b672c",
+   "vid": "4ffa970cd694",
    "state": "pending",
-   "media": "media/276e559b672c.mp4",
-   "thumb": "media/thumbs/276e559b672c.jpg",
+   "media": "media/4ffa970cd694.mp4",
+   "thumb": "media/thumbs/4ffa970cd694.jpg",
    "hosted": true
   },
   {
@@ -261,7 +261,7 @@
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
    "hook": "\"my biggest fear is getting chased\"",
-   "info": "(24.3s)\nSource: https://www.twitch.tv/videos/2948638164 @ 3:13:32–3:13:49 + 3:14:21–3:14:28 (streamed 2026-12-03)\nQC: 1080x1920, 15.4MB, sheets/dbd_lookbehind.jpg; QC33 text 100% / timing 99% / recall 98% — PASS; synccheck [0.057, 0.047] ok",
+   "info": "(24.3s)\nSource: https://www.twitch.tv/videos/2948638164 @ 3:13:32–3:13:49 + 3:14:21–3:14:28 (streamed 2026-12-03)\nQC: 1080x1920, 15.4MB, sheets/dbd_lookbehind.jpg; QC33 text 98% / timing 100% / recall 92% — PASS; synccheck [0.057, 0.047] ok",
    "note": "",
    "edited": 0,
    "feedback_reasons": [],
@@ -270,10 +270,10 @@
    "slug": "dbdlookbehind",
    "dupes": [],
    "updated_at": "2026-12-04T08:50:10-05:00",
-   "vid": "de1979c7140f",
+   "vid": "a551f6a3c225",
    "state": "pending",
-   "media": "media/de1979c7140f.mp4",
-   "thumb": "media/thumbs/de1979c7140f.jpg",
+   "media": "media/a551f6a3c225.mp4",
+   "thumb": "media/thumbs/a551f6a3c225.jpg",
    "hosted": true
   },
   {
@@ -311,7 +311,7 @@
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
    "hook": "\"why did you tease me like that?\"",
-   "info": "(22.8s)\nSource: https://www.twitch.tv/videos/2948638164 @ 1:31:59–1:32:22 (streamed 2026-12-03)\nQC: 1080x1920, 11.7MB, sheets/dbd_exittease.jpg; QC33 text 78% / timing 86% / recall 78% — FAIL; synccheck [0.058] ok",
+   "info": "(22.8s)\nSource: https://www.twitch.tv/videos/2948638164 @ 1:31:59–1:32:22 (streamed 2026-12-03)\nQC: 1080x1920, 11.7MB, sheets/dbd_exittease.jpg; QC33 text 85% / timing 39% / recall 98% — FAIL; synccheck [0.058] ok",
    "note": "",
    "edited": 0,
    "feedback_reasons": [],
@@ -320,10 +320,10 @@
    "slug": "dbdexittease",
    "dupes": [],
    "updated_at": "2026-12-04T07:57:05-05:00",
-   "vid": "2cf1e9d11af3",
+   "vid": "d6abc2d783c2",
    "state": "pending",
-   "media": "media/2cf1e9d11af3.mp4",
-   "thumb": "media/thumbs/2cf1e9d11af3.jpg",
+   "media": "media/d6abc2d783c2.mp4",
+   "thumb": "media/thumbs/d6abc2d783c2.jpg",
    "hosted": true
   },
   {
