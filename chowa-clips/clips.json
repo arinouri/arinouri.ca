@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T21:14:02+00:00",
+ "generated": "2026-12-04T23:18:41+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -506,7 +506,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_didyousee.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn didyousee",
    "caption": "",
    "hashtags": "",
@@ -519,7 +519,7 @@
    "feedback_at": "",
    "slug": "fndidyousee",
    "dupes": [],
-   "updated_at": "2026-11-29T20:13:11-05:00",
+   "updated_at": "2026-12-04T18:15:27-05:00",
    "vid": "0c1de14d3c80",
    "state": "yes",
    "media": "media/0c1de14d3c80.1080.mp4",
@@ -4216,11 +4216,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 547,
-  "clip_id": "2026-11-23_rawfish/fn_breathing.mp4",
+  "id": 548,
+  "clip_id": "2026-11-23_rawfish/fn_didyousee.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-04T15:21:20-05:00",
+  "ts": "2026-12-04T18:15:27-05:00",
   "undone": 0,
   "meta": ""
  }
