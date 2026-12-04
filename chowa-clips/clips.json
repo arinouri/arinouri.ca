@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T02:15:09+00:00",
+ "generated": "2026-12-04T05:19:17+00:00",
  "clips": [
   {
    "id": "2026-12-02_recut/f_ariangag_r3.mp4",
@@ -3780,38 +3780,22 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-03",
+  "today": "2026-12-04",
   "today_count": 0,
   "today_met": false,
-  "current": 1,
+  "current": 0,
   "best": 2,
-  "cycle_progress": 1,
+  "cycle_progress": 0,
   "reward_days": 7,
-  "days_to_reward": 6,
+  "days_to_reward": 7,
   "cycle_days": [
-   {
-    "date": "2026-12-02",
-    "dow": "W",
-    "count": 4,
-    "met": true,
-    "today": false,
-    "future": false
-   },
-   {
-    "date": "2026-12-03",
-    "dow": "T",
-    "count": 0,
-    "met": false,
-    "today": true,
-    "future": false
-   },
    {
     "date": "2026-12-04",
     "dow": "F",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-05",
@@ -3844,16 +3828,25 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2026-12-09",
+    "dow": "W",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
+   },
+   {
+    "date": "2026-12-10",
+    "dow": "T",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-11-27",
-    "dow": "Fri",
-    "count": 1,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-11-28",
     "dow": "Sat",
@@ -3892,6 +3885,13 @@
    {
     "date": "2026-12-03",
     "dow": "Thu",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-04",
+    "dow": "Fri",
     "count": 0,
     "met": false,
     "today": true
