@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:16:51+00:00",
+ "generated": "2026-12-04T21:14:02+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -456,7 +456,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_breathing.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn breathing",
    "caption": "",
    "hashtags": "",
@@ -469,7 +469,7 @@
    "feedback_at": "",
    "slug": "fnbreathing",
    "dupes": [],
-   "updated_at": "2026-11-29T20:12:40-05:00",
+   "updated_at": "2026-12-04T15:21:20-05:00",
    "vid": "536089aafd18",
    "state": "yes",
    "media": "media/536089aafd18.1080.mp4",
@@ -4216,12 +4216,12 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 546,
-  "clip_id": "2026-12-04_dbd/dbd_impression.mp4",
-  "prev_status": "pending",
-  "new_status": "rejected",
-  "ts": "2026-12-04T13:34:47-05:00",
+  "id": 547,
+  "clip_id": "2026-11-23_rawfish/fn_breathing.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-04T15:21:20-05:00",
   "undone": 0,
-  "meta": "{\"reasons\": [], \"feedback\": \"\"}"
+  "meta": ""
  }
 }
