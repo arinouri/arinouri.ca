@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:12:15+00:00",
+ "generated": "2026-12-04T19:16:51+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -24,31 +24,6 @@
    "state": "pending",
    "media": "media/14c0055ea923.mp4",
    "thumb": "media/thumbs/14c0055ea923.jpg",
-   "hosted": true
-  },
-  {
-   "id": "2026-12-04_dbd/dbd_impression.mp4",
-   "folder": "2026-12-04_dbd",
-   "file": "dbd_impression.mp4",
-   "kind": "short",
-   "status": "pending",
-   "title": "did i leave an impression?",
-   "caption": "",
-   "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
-   "hook": "\"did i leave an impression?\"",
-   "info": "(15.3s)\nSource: https://www.twitch.tv/videos/2948638164 @ 0:16:46–0:17:01 (streamed 2026-12-03)\nQC: 1080x1920, 6.7MB, sheets/dbd_impression.jpg; QC33 text 14% / timing 100% / recall 21% — FAIL; synccheck [0.057] ok",
-   "note": "",
-   "edited": 0,
-   "feedback_reasons": [],
-   "feedback_text": "",
-   "feedback_at": "",
-   "slug": "dbdimpression",
-   "dupes": [],
-   "updated_at": "2026-12-04T08:16:50-05:00",
-   "vid": "2b0d476c923a",
-   "state": "pending",
-   "media": "media/2b0d476c923a.mp4",
-   "thumb": "media/thumbs/2b0d476c923a.jpg",
    "hosted": true
   },
   {
@@ -1181,7 +1156,7 @@
    "folder": "2026-11-19_pirate",
    "file": "wizard_accounts.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i kept making new accounts like a freaking chud",
    "caption": "",
    "hashtags": "#chowaobby #wizard101 #throwback #twitchclips",
@@ -1194,7 +1169,7 @@
    "feedback_at": "",
    "slug": "wizardaccounts",
    "dupes": [],
-   "updated_at": "2026-11-29T20:30:54-05:00",
+   "updated_at": "2026-12-04T13:22:27-05:00",
    "vid": "309e5cdc9d87",
    "state": "yes",
    "media": "media/309e5cdc9d87.1080.mp4",
@@ -4106,7 +4081,7 @@
   "goal": 3,
   "timezone": "America/Toronto",
   "today": "2026-12-04",
-  "today_count": 0,
+  "today_count": 1,
   "today_met": false,
   "current": 0,
   "best": 2,
@@ -4117,7 +4092,7 @@
    {
     "date": "2026-12-04",
     "dow": "F",
-    "count": 0,
+    "count": 1,
     "met": false,
     "today": true,
     "future": false
@@ -4217,7 +4192,7 @@
    {
     "date": "2026-12-04",
     "dow": "Fri",
-    "count": 0,
+    "count": 1,
     "met": false,
     "today": true
    }
@@ -4241,12 +4216,12 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 544,
-  "clip_id": "2026-11-19_pirate/golddigger.mp4",
-  "prev_status": "approved",
-  "new_status": "posted",
-  "ts": "2026-12-03T20:21:33-05:00",
+  "id": 546,
+  "clip_id": "2026-12-04_dbd/dbd_impression.mp4",
+  "prev_status": "pending",
+  "new_status": "rejected",
+  "ts": "2026-12-04T13:34:47-05:00",
   "undone": 0,
-  "meta": ""
+  "meta": "{\"reasons\": [], \"feedback\": \"\"}"
  }
 }
