@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T17:19:05+00:00",
+ "generated": "2026-12-05T20:18:11+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -556,7 +556,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_fruit.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn fruit",
    "caption": "",
    "hashtags": "",
@@ -569,7 +569,7 @@
    "feedback_at": "",
    "slug": "fnfruit",
    "dupes": [],
-   "updated_at": "2026-11-29T20:14:08-05:00",
+   "updated_at": "2026-12-05T15:17:11-05:00",
    "vid": "4fdc062c43db",
    "state": "yes",
    "media": "media/4fdc062c43db.1080.mp4",
@@ -4216,11 +4216,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 551,
-  "clip_id": "2026-11-23_rawfish/fn_eggplant.mp4",
+  "id": 552,
+  "clip_id": "2026-11-23_rawfish/fn_fruit.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-05T11:23:10-05:00",
+  "ts": "2026-12-05T15:17:11-05:00",
   "undone": 0,
   "meta": ""
  }
