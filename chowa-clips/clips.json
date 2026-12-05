@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T05:12:39+00:00",
+ "generated": "2026-12-05T17:19:05+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -531,7 +531,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_eggplant.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn eggplant",
    "caption": "",
    "hashtags": "",
@@ -544,7 +544,7 @@
    "feedback_at": "",
    "slug": "fneggplant",
    "dupes": [],
-   "updated_at": "2026-11-29T20:14:07-05:00",
+   "updated_at": "2026-12-05T11:23:10-05:00",
    "vid": "db2170c17103",
    "state": "yes",
    "media": "media/db2170c17103.1080.mp4",
@@ -4216,11 +4216,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 550,
-  "clip_id": "2026-11-19_pirate/ai_fullbarred.mp4",
+  "id": 551,
+  "clip_id": "2026-11-23_rawfish/fn_eggplant.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-04T20:21:08-05:00",
+  "ts": "2026-12-05T11:23:10-05:00",
   "undone": 0,
   "meta": ""
  }
