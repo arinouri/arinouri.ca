@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:18:41+00:00",
+ "generated": "2026-12-05T02:20:46+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -349,7 +349,7 @@
    "state": "yes",
    "media": "media/121a6eab6bca.1080.mp4",
    "thumb": "media/thumbs/121a6eab6bca.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/f_fishwater.mp4",
@@ -981,7 +981,7 @@
    "folder": "2026-11-19_pirate",
    "file": "peter_griffin.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i'm kind of happy it's peter griffin who killed me",
    "caption": "",
    "hashtags": "#chowaobby #fortnite #petergriffin #twitchclips",
@@ -994,7 +994,7 @@
    "feedback_at": "",
    "slug": "petergriffin",
    "dupes": [],
-   "updated_at": "2026-11-29T20:26:21-05:00",
+   "updated_at": "2026-12-04T20:21:07-05:00",
    "vid": "1d2e97f15004",
    "state": "yes",
    "media": "media/1d2e97f15004.1080.mp4",
@@ -1181,7 +1181,7 @@
    "folder": "2026-11-19_pirate",
    "file": "ai_fullbarred.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i full barred the ai thinking it was a person",
    "caption": "",
    "hashtags": "#chowaobby #fortnite #fail #twitchclips",
@@ -1194,7 +1194,7 @@
    "feedback_at": "",
    "slug": "aifullbarred",
    "dupes": [],
-   "updated_at": "2026-11-29T20:31:25-05:00",
+   "updated_at": "2026-12-04T20:21:08-05:00",
    "vid": "70b0c5a50de7",
    "state": "yes",
    "media": "media/70b0c5a50de7.1080.mp4",
@@ -4216,11 +4216,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 548,
-  "clip_id": "2026-11-23_rawfish/fn_didyousee.mp4",
+  "id": 550,
+  "clip_id": "2026-11-19_pirate/ai_fullbarred.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-04T18:15:27-05:00",
+  "ts": "2026-12-04T20:21:08-05:00",
   "undone": 0,
   "meta": ""
  }
