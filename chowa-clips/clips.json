@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:18:11+00:00",
+ "generated": "2026-12-05T23:20:13+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -581,7 +581,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_funnychat.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn funnychat",
    "caption": "",
    "hashtags": "",
@@ -594,7 +594,7 @@
    "feedback_at": "",
    "slug": "fnfunnychat",
    "dupes": [],
-   "updated_at": "2026-11-29T20:14:08-05:00",
+   "updated_at": "2026-12-05T18:15:04-05:00",
    "vid": "2825ca831edc",
    "state": "yes",
    "media": "media/2825ca831edc.1080.mp4",
@@ -4216,11 +4216,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 552,
-  "clip_id": "2026-11-23_rawfish/fn_fruit.mp4",
+  "id": 553,
+  "clip_id": "2026-11-23_rawfish/fn_funnychat.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-05T15:17:11-05:00",
+  "ts": "2026-12-05T18:15:04-05:00",
   "undone": 0,
   "meta": ""
  }
