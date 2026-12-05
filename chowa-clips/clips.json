@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:20:46+00:00",
+ "generated": "2026-12-05T05:12:39+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -4080,8 +4080,8 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-04",
-  "today_count": 1,
+  "today": "2026-12-05",
+  "today_count": 0,
   "today_met": false,
   "current": 0,
   "best": 2,
@@ -4090,20 +4090,12 @@
   "days_to_reward": 7,
   "cycle_days": [
    {
-    "date": "2026-12-04",
-    "dow": "F",
-    "count": 1,
-    "met": false,
-    "today": true,
-    "future": false
-   },
-   {
     "date": "2026-12-05",
     "dow": "S",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-06",
@@ -4144,16 +4136,17 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2026-12-11",
+    "dow": "F",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-11-28",
-    "dow": "Sat",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-11-29",
     "dow": "Sun",
@@ -4193,6 +4186,13 @@
     "date": "2026-12-04",
     "dow": "Fri",
     "count": 1,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-05",
+    "dow": "Sat",
+    "count": 0,
     "met": false,
     "today": true
    }
