@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:20:13+00:00",
+ "generated": "2026-12-06T02:15:03+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
@@ -606,7 +606,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_lying.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn lying",
    "caption": "",
    "hashtags": "",
@@ -619,7 +619,7 @@
    "feedback_at": "",
    "slug": "fnlying",
    "dupes": [],
-   "updated_at": "2026-11-29T20:15:40-05:00",
+   "updated_at": "2026-12-05T20:20:12-05:00",
    "vid": "0bde60964e7b",
    "state": "yes",
    "media": "media/0bde60964e7b.1080.mp4",
@@ -631,7 +631,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_movecrazy.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn movecrazy",
    "caption": "",
    "hashtags": "",
@@ -644,7 +644,7 @@
    "feedback_at": "",
    "slug": "fnmovecrazy",
    "dupes": [],
-   "updated_at": "2026-11-29T20:16:10-05:00",
+   "updated_at": "2026-12-05T20:20:12-05:00",
    "vid": "1fa3a5720239",
    "state": "yes",
    "media": "media/1fa3a5720239.1080.mp4",
@@ -4216,11 +4216,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 553,
-  "clip_id": "2026-11-23_rawfish/fn_funnychat.mp4",
+  "id": 555,
+  "clip_id": "2026-11-23_rawfish/fn_movecrazy.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-05T18:15:04-05:00",
+  "ts": "2026-12-05T20:20:12-05:00",
   "undone": 0,
   "meta": ""
  }
