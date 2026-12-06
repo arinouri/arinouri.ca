@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T05:17:12+00:00",
+ "generated": "2026-12-06T17:13:12+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_shoulder.mp4",
@@ -656,7 +656,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_pvpstory.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn pvpstory",
    "caption": "",
    "hashtags": "",
@@ -669,7 +669,7 @@
    "feedback_at": "",
    "slug": "fnpvpstory",
    "dupes": [],
-   "updated_at": "2026-11-29T20:17:11-05:00",
+   "updated_at": "2026-12-06T11:21:36-05:00",
    "vid": "0510880cfa7a",
    "state": "yes",
    "media": "media/0510880cfa7a.1080.mp4",
@@ -4191,12 +4191,12 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 556,
-  "clip_id": "2026-12-04_dbd/dbd_favstreamer.mp4",
-  "prev_status": "pending",
-  "new_status": "rejected",
-  "ts": "2026-12-05T22:46:09-05:00",
+  "id": 557,
+  "clip_id": "2026-11-23_rawfish/fn_pvpstory.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-06T11:21:36-05:00",
   "undone": 0,
-  "meta": "{\"reasons\": [], \"feedback\": \"\"}"
+  "meta": ""
  }
 }
