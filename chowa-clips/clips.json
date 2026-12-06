@@ -1,31 +1,6 @@
 {
- "generated": "2026-12-06T02:15:03+00:00",
+ "generated": "2026-12-06T04:12:55+00:00",
  "clips": [
-  {
-   "id": "2026-12-04_dbd/dbd_favstreamer.mp4",
-   "folder": "2026-12-04_dbd",
-   "file": "dbd_favstreamer.mp4",
-   "kind": "short",
-   "status": "pending",
-   "title": "i'm actually somebody's favorite",
-   "caption": "",
-   "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
-   "hook": "\"i'm actually somebody's favorite\"",
-   "info": "(14.6s)\nSource: https://www.twitch.tv/videos/2948638164 @ 2:03:26–2:03:41 (streamed 2026-12-03)\nQC: 1080x1920, 3.7MB, sheets/dbd_favstreamer.jpg; QC33 text 100% / timing 95% / recall 100% — PASS; synccheck [0.057] ok",
-   "note": "",
-   "edited": 0,
-   "feedback_reasons": [],
-   "feedback_text": "",
-   "feedback_at": "",
-   "slug": "dbdfavstreamer",
-   "dupes": [],
-   "updated_at": "2026-12-04T07:52:04-05:00",
-   "vid": "14c0055ea923",
-   "state": "pending",
-   "media": "media/14c0055ea923.mp4",
-   "thumb": "media/thumbs/14c0055ea923.jpg",
-   "hosted": true
-  },
   {
    "id": "2026-12-04_dbd/dbd_shoulder.mp4",
    "folder": "2026-12-04_dbd",
@@ -4081,7 +4056,7 @@
   "goal": 3,
   "timezone": "America/Toronto",
   "today": "2026-12-05",
-  "today_count": 0,
+  "today_count": 1,
   "today_met": false,
   "current": 0,
   "best": 2,
@@ -4092,7 +4067,7 @@
    {
     "date": "2026-12-05",
     "dow": "S",
-    "count": 0,
+    "count": 1,
     "met": false,
     "today": true,
     "future": false
@@ -4192,7 +4167,7 @@
    {
     "date": "2026-12-05",
     "dow": "Sat",
-    "count": 0,
+    "count": 1,
     "met": false,
     "today": true
    }
@@ -4216,12 +4191,12 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 555,
-  "clip_id": "2026-11-23_rawfish/fn_movecrazy.mp4",
-  "prev_status": "approved",
-  "new_status": "posted",
-  "ts": "2026-12-05T20:20:12-05:00",
+  "id": 556,
+  "clip_id": "2026-12-04_dbd/dbd_favstreamer.mp4",
+  "prev_status": "pending",
+  "new_status": "rejected",
+  "ts": "2026-12-05T22:46:09-05:00",
   "undone": 0,
-  "meta": ""
+  "meta": "{\"reasons\": [], \"feedback\": \"\"}"
  }
 }
