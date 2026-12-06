@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:13:12+00:00",
+ "generated": "2026-12-06T21:18:11+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_shoulder.mp4",
@@ -681,7 +681,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_shockwaves.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn shockwaves",
    "caption": "",
    "hashtags": "",
@@ -694,7 +694,7 @@
    "feedback_at": "",
    "slug": "fnshockwaves",
    "dupes": [],
-   "updated_at": "2026-11-29T20:17:42-05:00",
+   "updated_at": "2026-12-06T15:22:00-05:00",
    "vid": "88c513131adb",
    "state": "yes",
    "media": "media/88c513131adb.1080.mp4",
@@ -4191,11 +4191,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 557,
-  "clip_id": "2026-11-23_rawfish/fn_pvpstory.mp4",
+  "id": 558,
+  "clip_id": "2026-11-23_rawfish/fn_shockwaves.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-06T11:21:36-05:00",
+  "ts": "2026-12-06T15:22:00-05:00",
   "undone": 0,
   "meta": ""
  }
