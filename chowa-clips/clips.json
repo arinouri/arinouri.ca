@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:18:11+00:00",
+ "generated": "2026-12-07T00:16:36+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_shoulder.mp4",
@@ -706,7 +706,7 @@
    "folder": "2026-11-23_rawfish",
    "file": "fn_threekills.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "fn threekills",
    "caption": "",
    "hashtags": "",
@@ -719,7 +719,7 @@
    "feedback_at": "",
    "slug": "fnthreekills",
    "dupes": [],
-   "updated_at": "2026-11-29T20:19:45-05:00",
+   "updated_at": "2026-12-06T18:23:21-05:00",
    "vid": "40206e24b8c7",
    "state": "yes",
    "media": "media/40206e24b8c7.1080.mp4",
@@ -781,7 +781,7 @@
    "folder": "2026-11-19_pirate",
    "file": "book_lastpage.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i think i need to write a book",
    "caption": "",
    "hashtags": "#chowaobby #fortnite #twitchclips #funny",
@@ -794,7 +794,7 @@
    "feedback_at": "",
    "slug": "booklastpage",
    "dupes": [],
-   "updated_at": "2026-11-29T20:21:17-05:00",
+   "updated_at": "2026-12-06T18:23:21-05:00",
    "vid": "2532249e8b04",
    "state": "yes",
    "media": "media/2532249e8b04.1080.mp4",
@@ -4191,11 +4191,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 558,
-  "clip_id": "2026-11-23_rawfish/fn_shockwaves.mp4",
+  "id": 560,
+  "clip_id": "2026-11-19_pirate/book_lastpage.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-06T15:22:00-05:00",
+  "ts": "2026-12-06T18:23:21-05:00",
   "undone": 0,
   "meta": ""
  }
