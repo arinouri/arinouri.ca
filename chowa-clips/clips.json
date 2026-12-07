@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T10:22:57+00:00",
+ "generated": "2026-12-07T19:14:25+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_beard.mp4",
@@ -1181,7 +1181,7 @@
    "folder": "2026-11-19_pirate",
    "file": "manifest_urine.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "manifestation is a real thing, guys",
    "caption": "",
    "hashtags": "#chowaobby #manifestation #fortnite #twitchclips",
@@ -1194,7 +1194,7 @@
    "feedback_at": "",
    "slug": "manifesturine",
    "dupes": [],
-   "updated_at": "2026-11-29T20:23:49-05:00",
+   "updated_at": "2026-12-07T13:21:25-05:00",
    "vid": "4957998e3ee1",
    "state": "yes",
    "media": "media/4957998e3ee1.1080.mp4",
@@ -4516,11 +4516,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 561,
-  "clip_id": "2026-11-19_pirate/drip_luffy.mp4",
+  "id": 562,
+  "clip_id": "2026-11-19_pirate/manifest_urine.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-06T20:19:21-05:00",
+  "ts": "2026-12-07T13:21:25-05:00",
   "undone": 0,
   "meta": ""
  }
