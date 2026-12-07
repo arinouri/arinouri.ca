@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T19:14:25+00:00",
+ "generated": "2026-12-07T21:18:36+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_beard.mp4",
@@ -1331,7 +1331,7 @@
    "folder": "2026-11-19_pirate",
    "file": "ipad_difference.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "are you playing on your pc or your ipad?",
    "caption": "",
    "hashtags": "#chowaobby #fortnite #twitchclips #gaming",
@@ -1344,7 +1344,7 @@
    "feedback_at": "",
    "slug": "ipaddifference",
    "dupes": [],
-   "updated_at": "2026-11-29T20:27:22-05:00",
+   "updated_at": "2026-12-07T15:19:07-05:00",
    "vid": "895b180ee5b7",
    "state": "yes",
    "media": "media/895b180ee5b7.1080.mp4",
@@ -4516,11 +4516,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 562,
-  "clip_id": "2026-11-19_pirate/manifest_urine.mp4",
+  "id": 563,
+  "clip_id": "2026-11-19_pirate/ipad_difference.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-07T13:21:25-05:00",
+  "ts": "2026-12-07T15:19:07-05:00",
   "undone": 0,
   "meta": ""
  }
