@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:20:58+00:00",
+ "generated": "2026-12-07T05:19:32+00:00",
  "clips": [
   {
    "id": "2026-12-04_dbd/dbd_shoulder.mp4",
@@ -4055,7 +4055,7 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-06",
+  "today": "2026-12-07",
   "today_count": 0,
   "today_met": false,
   "current": 0,
@@ -4065,20 +4065,12 @@
   "days_to_reward": 7,
   "cycle_days": [
    {
-    "date": "2026-12-06",
-    "dow": "S",
-    "count": 0,
-    "met": false,
-    "today": true,
-    "future": false
-   },
-   {
     "date": "2026-12-07",
     "dow": "M",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-08",
@@ -4119,16 +4111,17 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2026-12-13",
+    "dow": "S",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-11-30",
-    "dow": "Mon",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-12-01",
     "dow": "Tue",
@@ -4167,6 +4160,13 @@
    {
     "date": "2026-12-06",
     "dow": "Sun",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-07",
+    "dow": "Mon",
     "count": 0,
     "met": false,
     "today": true
