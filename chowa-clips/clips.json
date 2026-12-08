@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T05:18:22+00:00",
+ "generated": "2026-12-08T21:16:17+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -574,7 +574,7 @@
    "state": "yes",
    "media": "media/424e2e0da7f8.1080.mp4",
    "thumb": "media/thumbs/424e2e0da7f8.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_alphaquote.mp4",
