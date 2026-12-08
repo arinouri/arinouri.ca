@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:46:47+00:00",
+ "generated": "2026-12-08T02:16:16+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -56,7 +56,7 @@
    "folder": "2026-12-07_fortnite",
    "file": "fn_gangsta.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i ain't scared of nobody. i'm gangsta.",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite #fortnite",
@@ -69,7 +69,7 @@
    "feedback_at": "",
    "slug": "fngangsta",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:37-05:00",
+   "updated_at": "2026-12-07T20:19:18-05:00",
    "vid": "9e3ebb39dcdf",
    "state": "yes",
    "media": "media/9e3ebb39dcdf.1080.mp4",
@@ -1281,7 +1281,7 @@
    "folder": "2026-11-19_pirate",
    "file": "backhand_fronthand.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "backhanded? that's the front hand, bro",
    "caption": "",
    "hashtags": "#chowaobby #fortnite #twitchclips #gaming",
@@ -1294,7 +1294,7 @@
    "feedback_at": "",
    "slug": "backhandfronthand",
    "dupes": [],
-   "updated_at": "2026-11-29T20:29:23-05:00",
+   "updated_at": "2026-12-07T20:19:18-05:00",
    "vid": "f8935b9eec70",
    "state": "yes",
    "media": "media/f8935b9eec70.1080.mp4",
@@ -4391,11 +4391,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 589,
-  "clip_id": "2026-12-02_recut/f_ariangag_r3.mp4",
-  "prev_status": "pending",
-  "new_status": "approved",
-  "ts": "2026-12-07T18:46:38-05:00",
+  "id": 591,
+  "clip_id": "2026-12-07_fortnite/fn_gangsta.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-07T20:19:18-05:00",
   "undone": 0,
   "meta": ""
  }
