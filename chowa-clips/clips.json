@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T17:15:59+00:00",
+ "generated": "2026-12-09T19:16:27+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -1049,7 +1049,7 @@
    "state": "yes",
    "media": "media/989704eaf390.1080.mp4",
    "thumb": "media/thumbs/989704eaf390.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/manifest_urine.mp4",
