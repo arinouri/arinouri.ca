@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:17:41+00:00",
+ "generated": "2026-12-09T02:16:08+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -481,7 +481,7 @@
    "folder": "2026-12-02_recut",
    "file": "f_ariangag_r3.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "arian, you're gonna gag",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #rawfish #irl",
@@ -494,7 +494,7 @@
    "feedback_at": "",
    "slug": "fariangagr3",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-08T20:23:02-05:00",
    "vid": "ab655a9f125d",
    "state": "yes",
    "media": "media/ab655a9f125d.1080.mp4",
@@ -674,7 +674,7 @@
    "state": "yes",
    "media": "media/b216b691fab3.1080.mp4",
    "thumb": "media/thumbs/b216b691fab3.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_didyousee.mp4",
@@ -849,7 +849,7 @@
    "state": "yes",
    "media": "media/6729dc3c6b90.1080.mp4",
    "thumb": "media/thumbs/6729dc3c6b90.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_pvpstory.mp4",
@@ -4391,11 +4391,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 593,
-  "clip_id": "2026-12-07_fortnite/fn_iceage.mp4",
+  "id": 594,
+  "clip_id": "2026-12-02_recut/f_ariangag_r3.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-08T18:22:17-05:00",
+  "ts": "2026-12-08T20:23:02-05:00",
   "undone": 0,
   "meta": ""
  }
