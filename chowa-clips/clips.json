@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-08T21:16:17+00:00",
+ "generated": "2026-12-09T00:17:41+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
    "folder": "2026-12-07_fortnite",
    "file": "fn_iceage.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "ain't no way you put me as the ice age baby",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite #fortnite",
@@ -19,7 +19,7 @@
    "feedback_at": "",
    "slug": "fniceage",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:37-05:00",
+   "updated_at": "2026-12-08T18:22:17-05:00",
    "vid": "be26bfb91942",
    "state": "yes",
    "media": "media/be26bfb91942.1080.mp4",
@@ -356,7 +356,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_fingerprints.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i went to get my fingerprints taken",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -369,7 +369,7 @@
    "feedback_at": "",
    "slug": "dbdfingerprints",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-08T18:22:17-05:00",
    "vid": "c2253eaa689b",
    "state": "yes",
    "media": "media/c2253eaa689b.1080.mp4",
@@ -1199,7 +1199,7 @@
    "state": "yes",
    "media": "media/bd64327903dd.1080.mp4",
    "thumb": "media/thumbs/bd64327903dd.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/ipad_difference.mp4",
@@ -4391,11 +4391,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 591,
-  "clip_id": "2026-12-07_fortnite/fn_gangsta.mp4",
+  "id": 593,
+  "clip_id": "2026-12-07_fortnite/fn_iceage.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-07T20:19:18-05:00",
+  "ts": "2026-12-08T18:22:17-05:00",
   "undone": 0,
   "meta": ""
  }
