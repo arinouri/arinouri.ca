@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T05:14:16+00:00",
+ "generated": "2026-12-09T17:15:59+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -31,7 +31,7 @@
    "folder": "2026-12-07_fortnite",
    "file": "fn_toothfairy.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i'm 21 my friend i woke up my back started hurting",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite #fortnite",
@@ -44,7 +44,7 @@
    "feedback_at": "",
    "slug": "fntoothfairy",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:37-05:00",
+   "updated_at": "2026-12-09T11:24:20-05:00",
    "vid": "8690f0bf9469",
    "state": "yes",
    "media": "media/8690f0bf9469.1080.mp4",
@@ -4391,11 +4391,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 594,
-  "clip_id": "2026-12-02_recut/f_ariangag_r3.mp4",
+  "id": 595,
+  "clip_id": "2026-12-07_fortnite/fn_toothfairy.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-08T20:23:02-05:00",
+  "ts": "2026-12-09T11:24:20-05:00",
   "undone": 0,
   "meta": ""
  }
