@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:16:27+00:00",
+ "generated": "2026-12-09T21:15:17+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -81,7 +81,7 @@
    "folder": "2026-12-07_fortnite",
    "file": "fn_monkey.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i think your girl probably liked you better when you were chunky monkey",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite #fortnite",
@@ -94,7 +94,7 @@
    "feedback_at": "",
    "slug": "fnmonkey",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:37-05:00",
+   "updated_at": "2026-12-09T15:18:34-05:00",
    "vid": "b92742df7c89",
    "state": "yes",
    "media": "media/b92742df7c89.1080.mp4",
@@ -1149,7 +1149,7 @@
    "state": "yes",
    "media": "media/1dbe6578d825.1080.mp4",
    "thumb": "media/thumbs/1dbe6578d825.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/peter_griffin.mp4",
@@ -4391,11 +4391,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 595,
-  "clip_id": "2026-12-07_fortnite/fn_toothfairy.mp4",
+  "id": 596,
+  "clip_id": "2026-12-07_fortnite/fn_monkey.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-09T11:24:20-05:00",
+  "ts": "2026-12-09T15:18:34-05:00",
   "undone": 0,
   "meta": ""
  }
