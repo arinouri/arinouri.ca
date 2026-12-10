@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:16:41+00:00",
+ "generated": "2026-12-10T21:17:38+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_nerf.mp4",
@@ -481,7 +481,7 @@
    "folder": "2026-12-07_fortnite",
    "file": "fn_chunky.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i'm a little chunky like a cow",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite #fortnite",
@@ -494,7 +494,7 @@
    "feedback_at": "",
    "slug": "fnchunky",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:37-05:00",
+   "updated_at": "2026-12-10T15:16:30-05:00",
    "vid": "60268061a95f",
    "state": "yes",
    "media": "media/60268061a95f.1080.mp4",
@@ -1674,7 +1674,7 @@
    "state": "yes",
    "media": "media/ebcc54d9b974.1080.mp4",
    "thumb": "media/thumbs/ebcc54d9b974.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/wizard_accounts.mp4",
@@ -4741,11 +4741,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 600,
-  "clip_id": "2026-12-04_dbd/dbd_shoulder.mp4",
+  "id": 601,
+  "clip_id": "2026-12-07_fortnite/fn_chunky.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-10T13:23:48-05:00",
+  "ts": "2026-12-10T15:16:30-05:00",
   "undone": 0,
   "meta": ""
  }
