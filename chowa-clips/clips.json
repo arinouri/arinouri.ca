@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T21:15:17+00:00",
+ "generated": "2026-12-10T00:14:31+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -331,7 +331,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_likesofme.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "don't mess with the likes of me, friend",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -344,7 +344,7 @@
    "feedback_at": "",
    "slug": "dbdlikesofme",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-09T18:19:55-05:00",
    "vid": "d2fc192fc9b1",
    "state": "yes",
    "media": "media/d2fc192fc9b1.1080.mp4",
@@ -381,7 +381,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_mcdonalds.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i picked up my mcdonald's bag and pointed at it",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -394,7 +394,7 @@
    "feedback_at": "",
    "slug": "dbdmcdonalds",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-09T18:19:55-05:00",
    "vid": "b47c098bc5f1",
    "state": "yes",
    "media": "media/b47c098bc5f1.1080.mp4",
@@ -1124,7 +1124,7 @@
    "state": "yes",
    "media": "media/8985377ea82d.1080.mp4",
    "thumb": "media/thumbs/8985377ea82d.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/evil_friends.mp4",
@@ -1249,7 +1249,7 @@
    "state": "yes",
    "media": "media/36f177423d58.1080.mp4",
    "thumb": "media/thumbs/36f177423d58.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/brain_lightspeed.mp4",
@@ -4391,11 +4391,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 596,
-  "clip_id": "2026-12-07_fortnite/fn_monkey.mp4",
+  "id": 598,
+  "clip_id": "2026-12-04_dbd/dbd_likesofme.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-09T15:18:34-05:00",
+  "ts": "2026-12-09T18:19:55-05:00",
   "undone": 0,
   "meta": ""
  }
