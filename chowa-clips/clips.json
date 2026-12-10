@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:14:31+00:00",
+ "generated": "2026-12-10T02:19:07+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -106,7 +106,7 @@
    "folder": "2026-12-07_fortnite",
    "file": "fn_priorities.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "that's how you know that i have my priorities straight",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite #fortnite",
@@ -119,7 +119,7 @@
    "feedback_at": "",
    "slug": "fnpriorities",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:37-05:00",
+   "updated_at": "2026-12-09T20:23:42-05:00",
    "vid": "587c7810c0da",
    "state": "yes",
    "media": "media/587c7810c0da.1080.mp4",
@@ -624,7 +624,7 @@
    "state": "yes",
    "media": "media/1f83e9607c05.1080.mp4",
    "thumb": "media/thumbs/1f83e9607c05.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_breathing.mp4",
@@ -4391,11 +4391,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 598,
-  "clip_id": "2026-12-04_dbd/dbd_likesofme.mp4",
+  "id": 599,
+  "clip_id": "2026-12-07_fortnite/fn_priorities.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-09T18:19:55-05:00",
+  "ts": "2026-12-09T20:23:42-05:00",
   "undone": 0,
   "meta": ""
  }
