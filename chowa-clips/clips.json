@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T09:22:29+00:00",
+ "generated": "2026-12-10T17:15:00+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_nerf.mp4",
@@ -1449,7 +1449,7 @@
    "state": "yes",
    "media": "media/6e34b496c8bc.1080.mp4",
    "thumb": "media/thumbs/6e34b496c8bc.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/gamble_father.mp4",
