@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:15:00+00:00",
+ "generated": "2026-12-10T19:16:41+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_nerf.mp4",
@@ -556,7 +556,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_shoulder.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "you picked me up, maria. i'm on your shoulder",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -569,7 +569,7 @@
    "feedback_at": "",
    "slug": "dbdshoulder",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-10T13:23:48-05:00",
    "vid": "61e22baad3a6",
    "state": "yes",
    "media": "media/61e22baad3a6.1080.mp4",
@@ -4741,11 +4741,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 599,
-  "clip_id": "2026-12-07_fortnite/fn_priorities.mp4",
+  "id": 600,
+  "clip_id": "2026-12-04_dbd/dbd_shoulder.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-09T20:23:42-05:00",
+  "ts": "2026-12-10T13:23:48-05:00",
   "undone": 0,
   "meta": ""
  }
