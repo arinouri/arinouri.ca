@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:19:07+00:00",
+ "generated": "2026-12-10T05:14:38+00:00",
  "clips": [
   {
    "id": "2026-12-07_fortnite/fn_iceage.mp4",
@@ -4255,7 +4255,7 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-09",
+  "today": "2026-12-10",
   "today_count": 0,
   "today_met": false,
   "current": 0,
@@ -4265,20 +4265,12 @@
   "days_to_reward": 7,
   "cycle_days": [
    {
-    "date": "2026-12-09",
-    "dow": "W",
-    "count": 0,
-    "met": false,
-    "today": true,
-    "future": false
-   },
-   {
     "date": "2026-12-10",
     "dow": "T",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-11",
@@ -4319,16 +4311,17 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2026-12-16",
+    "dow": "W",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-12-03",
-    "dow": "Thu",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-12-04",
     "dow": "Fri",
@@ -4367,6 +4360,13 @@
    {
     "date": "2026-12-09",
     "dow": "Wed",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-10",
+    "dow": "Thu",
     "count": 0,
     "met": false,
     "today": true
