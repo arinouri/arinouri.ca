@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T19:14:37+00:00",
+ "generated": "2026-12-11T20:18:28+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_hatch.mp4",
@@ -531,7 +531,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_alwaysyou.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "it's always you, man",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -544,7 +544,7 @@
    "feedback_at": "",
    "slug": "dbdalwaysyou",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-11T15:14:46-05:00",
    "vid": "842e099832c6",
    "state": "yes",
    "media": "media/842e099832c6.1080.mp4",
@@ -4641,11 +4641,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 619,
-  "clip_id": "2026-12-07_fortnite/fn_canada.mp4",
+  "id": 620,
+  "clip_id": "2026-12-04_dbd/dbd_alwaysyou.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-11T13:21:33-05:00",
+  "ts": "2026-12-11T15:14:46-05:00",
   "undone": 0,
   "meta": ""
  }
