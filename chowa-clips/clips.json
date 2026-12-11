@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:18:28+00:00",
+ "generated": "2026-12-11T21:17:54+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_hatch.mp4",
@@ -899,7 +899,7 @@
    "state": "yes",
    "media": "media/536089aafd18.1080.mp4",
    "thumb": "media/thumbs/536089aafd18.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_clickbait.mp4",
