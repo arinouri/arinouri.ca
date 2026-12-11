@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T01:16:32+00:00",
+ "generated": "2026-12-11T02:17:50+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_hatch.mp4",
@@ -506,7 +506,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_crush.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "maybe he has a crush on you, bro",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -519,7 +519,7 @@
    "feedback_at": "",
    "slug": "dbdcrush",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-10T20:20:52-05:00",
    "vid": "8eb516a87040",
    "state": "yes",
    "media": "media/8eb516a87040.1080.mp4",
@@ -1199,7 +1199,7 @@
    "state": "yes",
    "media": "media/2f611ce2c125.1080.mp4",
    "thumb": "media/thumbs/2f611ce2c125.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/golddigger.mp4",
@@ -1224,7 +1224,7 @@
    "state": "yes",
    "media": "media/ae97f4975ab9.1080.mp4",
    "thumb": "media/thumbs/ae97f4975ab9.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/book_lastpage.mp4",
@@ -4641,11 +4641,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 617,
-  "clip_id": "2026-12-10_dbd2/d2_curd.mp4",
-  "prev_status": "pending",
-  "new_status": "approved",
-  "ts": "2026-12-10T19:49:45-05:00",
+  "id": 618,
+  "clip_id": "2026-12-04_dbd/dbd_crush.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-10T20:20:52-05:00",
   "undone": 0,
   "meta": ""
  }
