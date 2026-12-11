@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T05:13:47+00:00",
+ "generated": "2026-12-11T19:14:37+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_hatch.mp4",
@@ -431,7 +431,7 @@
    "folder": "2026-12-07_fortnite",
    "file": "fn_canada.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "air literally smells better in canada",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite #fortnite",
@@ -444,7 +444,7 @@
    "feedback_at": "",
    "slug": "fncanada",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:37-05:00",
+   "updated_at": "2026-12-11T13:21:33-05:00",
    "vid": "1799ba6e9fdd",
    "state": "yes",
    "media": "media/1799ba6e9fdd.1080.mp4",
@@ -1599,7 +1599,7 @@
    "state": "yes",
    "media": "media/309e5cdc9d87.1080.mp4",
    "thumb": "media/thumbs/309e5cdc9d87.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/ai_fullbarred.mp4",
@@ -4641,11 +4641,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 618,
-  "clip_id": "2026-12-04_dbd/dbd_crush.mp4",
+  "id": 619,
+  "clip_id": "2026-12-07_fortnite/fn_canada.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-10T20:20:52-05:00",
+  "ts": "2026-12-11T13:21:33-05:00",
   "undone": 0,
   "meta": ""
  }
