@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T21:17:54+00:00",
+ "generated": "2026-12-11T23:18:42+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_hatch.mp4",
@@ -556,7 +556,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_firstescape.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "and just like that, we did it",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -569,7 +569,7 @@
    "feedback_at": "",
    "slug": "dbdfirstescape",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-11T18:18:30-05:00",
    "vid": "4ffa970cd694",
    "state": "yes",
    "media": "media/4ffa970cd694.1080.mp4",
@@ -949,7 +949,7 @@
    "state": "yes",
    "media": "media/0c1de14d3c80.1080.mp4",
    "thumb": "media/thumbs/0c1de14d3c80.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_eggplant.mp4",
@@ -4641,11 +4641,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 620,
-  "clip_id": "2026-12-04_dbd/dbd_alwaysyou.mp4",
+  "id": 621,
+  "clip_id": "2026-12-04_dbd/dbd_firstescape.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-11T15:14:46-05:00",
+  "ts": "2026-12-11T18:18:30-05:00",
   "undone": 0,
   "meta": ""
  }
