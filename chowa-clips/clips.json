@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:18:15+00:00",
+ "generated": "2026-12-12T21:12:45+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -106,7 +106,7 @@
    "folder": "2026-12-10_dbd2",
    "file": "d2_notplay.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "guys, this is not actually how i play",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -119,7 +119,7 @@
    "feedback_at": "",
    "slug": "d2notplay",
    "dupes": [],
-   "updated_at": "2026-12-10T19:49:45-05:00",
+   "updated_at": "2026-12-12T15:16:29-05:00",
    "vid": "3f57bd52dec8",
    "state": "yes",
    "media": "media/3f57bd52dec8.1080.mp4",
@@ -1074,7 +1074,7 @@
    "state": "yes",
    "media": "media/4fdc062c43db.1080.mp4",
    "thumb": "media/thumbs/4fdc062c43db.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_funnychat.mp4",
@@ -4716,11 +4716,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 624,
-  "clip_id": "2026-12-04_dbd/dbd_exittease.mp4",
+  "id": 625,
+  "clip_id": "2026-12-10_dbd2/d2_notplay.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-12T13:22:58-05:00",
+  "ts": "2026-12-12T15:16:29-05:00",
   "undone": 0,
   "meta": ""
  }
