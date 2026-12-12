@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T23:18:42+00:00",
+ "generated": "2026-12-12T02:15:33+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_hatch.mp4",
@@ -656,7 +656,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_lookbehind.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "my biggest fear is getting chased",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -669,7 +669,7 @@
    "feedback_at": "",
    "slug": "dbdlookbehind",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-11T20:22:41-05:00",
    "vid": "a551f6a3c225",
    "state": "yes",
    "media": "media/a551f6a3c225.1080.mp4",
@@ -681,7 +681,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_bullying.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "this is actually bullying",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -694,7 +694,7 @@
    "feedback_at": "",
    "slug": "dbdbullying",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-11T20:22:41-05:00",
    "vid": "32a89f3c14e4",
    "state": "yes",
    "media": "media/32a89f3c14e4.1080.mp4",
@@ -1424,7 +1424,7 @@
    "state": "yes",
    "media": "media/1d2e97f15004.1080.mp4",
    "thumb": "media/thumbs/1d2e97f15004.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/minecraft_villagers.mp4",
@@ -1624,7 +1624,7 @@
    "state": "yes",
    "media": "media/70b0c5a50de7.1080.mp4",
    "thumb": "media/thumbs/70b0c5a50de7.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-13_inscryption2/room_spirits.mp4",
@@ -4641,11 +4641,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 621,
-  "clip_id": "2026-12-04_dbd/dbd_firstescape.mp4",
+  "id": 623,
+  "clip_id": "2026-12-04_dbd/dbd_bullying.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-11T18:18:30-05:00",
+  "ts": "2026-12-11T20:22:41-05:00",
   "undone": 0,
   "meta": ""
  }
