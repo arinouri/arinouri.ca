@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T02:15:33+00:00",
+ "generated": "2026-12-12T05:16:23+00:00",
  "clips": [
   {
    "id": "2026-12-10_dbd2/d2_hatch.mp4",
@@ -4505,38 +4505,22 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-11",
+  "today": "2026-12-12",
   "today_count": 0,
   "today_met": false,
-  "current": 1,
+  "current": 0,
   "best": 2,
-  "cycle_progress": 1,
+  "cycle_progress": 0,
   "reward_days": 7,
-  "days_to_reward": 6,
+  "days_to_reward": 7,
   "cycle_days": [
-   {
-    "date": "2026-12-10",
-    "dow": "T",
-    "count": 14,
-    "met": true,
-    "today": false,
-    "future": false
-   },
-   {
-    "date": "2026-12-11",
-    "dow": "F",
-    "count": 0,
-    "met": false,
-    "today": true,
-    "future": false
-   },
    {
     "date": "2026-12-12",
     "dow": "S",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-13",
@@ -4569,16 +4553,25 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2026-12-17",
+    "dow": "T",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
+   },
+   {
+    "date": "2026-12-18",
+    "dow": "F",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-12-05",
-    "dow": "Sat",
-    "count": 1,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-12-06",
     "dow": "Sun",
@@ -4617,6 +4610,13 @@
    {
     "date": "2026-12-11",
     "dow": "Fri",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-12",
+    "dow": "Sat",
     "count": 0,
     "met": false,
     "today": true
