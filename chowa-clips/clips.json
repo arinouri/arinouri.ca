@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T17:17:34+00:00",
+ "generated": "2026-12-12T19:18:15+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -781,7 +781,7 @@
    "folder": "2026-12-04_dbd",
    "file": "dbd_exittease.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "why did you tease me like that?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -794,7 +794,7 @@
    "feedback_at": "",
    "slug": "dbdexittease",
    "dupes": [],
-   "updated_at": "2026-12-07T18:46:38-05:00",
+   "updated_at": "2026-12-12T13:22:58-05:00",
    "vid": "d6abc2d783c2",
    "state": "yes",
    "media": "media/d6abc2d783c2.1080.mp4",
@@ -4716,11 +4716,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 623,
-  "clip_id": "2026-12-04_dbd/dbd_bullying.mp4",
+  "id": 624,
+  "clip_id": "2026-12-04_dbd/dbd_exittease.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-11T20:22:41-05:00",
+  "ts": "2026-12-12T13:22:58-05:00",
   "undone": 0,
   "meta": ""
  }
