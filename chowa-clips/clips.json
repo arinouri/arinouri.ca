@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T07:05:02+00:00",
+ "generated": "2026-12-12T17:17:34+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -1049,7 +1049,7 @@
    "state": "yes",
    "media": "media/db2170c17103.1080.mp4",
    "thumb": "media/thumbs/db2170c17103.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_fruit.mp4",
