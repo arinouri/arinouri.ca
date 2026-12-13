@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:16:32+00:00",
+ "generated": "2026-12-13T05:19:11+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -4580,7 +4580,7 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-12",
+  "today": "2026-12-13",
   "today_count": 0,
   "today_met": false,
   "current": 0,
@@ -4590,20 +4590,12 @@
   "days_to_reward": 7,
   "cycle_days": [
    {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dow": "S",
     "count": 0,
     "met": false,
     "today": true,
     "future": false
-   },
-   {
-    "date": "2026-12-13",
-    "dow": "S",
-    "count": 0,
-    "met": false,
-    "today": false,
-    "future": true
    },
    {
     "date": "2026-12-14",
@@ -4644,16 +4636,17 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2026-12-19",
+    "dow": "S",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-12-06",
-    "dow": "Sun",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-12-07",
     "dow": "Mon",
@@ -4692,6 +4685,13 @@
    {
     "date": "2026-12-12",
     "dow": "Sat",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-13",
+    "dow": "Sun",
     "count": 0,
     "met": false,
     "today": true
