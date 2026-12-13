@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:19:06+00:00",
+ "generated": "2026-12-13T20:44:11+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -1224,7 +1224,7 @@
    "state": "yes",
    "media": "media/88c513131adb.1080.mp4",
    "thumb": "media/thumbs/88c513131adb.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_threekills.mp4",
