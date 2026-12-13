@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T21:12:45+00:00",
+ "generated": "2026-12-13T00:19:15+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -81,7 +81,7 @@
    "folder": "2026-12-10_dbd2",
    "file": "d2_hatch.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "you're gonna stomp on me, i just know it",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -94,7 +94,7 @@
    "feedback_at": "",
    "slug": "d2hatch",
    "dupes": [],
-   "updated_at": "2026-12-10T19:41:25-05:00",
+   "updated_at": "2026-12-12T18:22:22-05:00",
    "vid": "55c04f0321a4",
    "state": "yes",
    "media": "media/55c04f0321a4.1080.mp4",
@@ -156,7 +156,7 @@
    "folder": "2026-12-10_dbd2",
    "file": "d2_mcd.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "are you gonna subscribe to me every month?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -169,7 +169,7 @@
    "feedback_at": "",
    "slug": "d2mcd",
    "dupes": [],
-   "updated_at": "2026-12-10T19:49:45-05:00",
+   "updated_at": "2026-12-12T18:22:22-05:00",
    "vid": "9e7aa4f81bae",
    "state": "yes",
    "media": "media/9e7aa4f81bae.1080.mp4",
@@ -1099,7 +1099,7 @@
    "state": "yes",
    "media": "media/2825ca831edc.1080.mp4",
    "thumb": "media/thumbs/2825ca831edc.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_lying.mp4",
@@ -4716,11 +4716,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 625,
-  "clip_id": "2026-12-10_dbd2/d2_notplay.mp4",
+  "id": 627,
+  "clip_id": "2026-12-10_dbd2/d2_mcd.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-12T15:16:29-05:00",
+  "ts": "2026-12-12T18:22:22-05:00",
   "undone": 0,
   "meta": ""
  }
