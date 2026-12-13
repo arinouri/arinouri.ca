@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:19:15+00:00",
+ "generated": "2026-12-13T02:16:32+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -131,7 +131,7 @@
    "folder": "2026-12-10_dbd2",
    "file": "d2_kobe.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i'm gonna be the kobe bryant of this team",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -144,7 +144,7 @@
    "feedback_at": "",
    "slug": "d2kobe",
    "dupes": [],
-   "updated_at": "2026-12-10T19:49:45-05:00",
+   "updated_at": "2026-12-12T20:19:50-05:00",
    "vid": "a9edb6d7956b",
    "state": "yes",
    "media": "media/a9edb6d7956b.1080.mp4",
@@ -1124,7 +1124,7 @@
    "state": "yes",
    "media": "media/0bde60964e7b.1080.mp4",
    "thumb": "media/thumbs/0bde60964e7b.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_movecrazy.mp4",
@@ -1149,7 +1149,7 @@
    "state": "yes",
    "media": "media/1fa3a5720239.1080.mp4",
    "thumb": "media/thumbs/1fa3a5720239.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/fn_pistol.mp4",
@@ -4716,11 +4716,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 627,
-  "clip_id": "2026-12-10_dbd2/d2_mcd.mp4",
+  "id": 628,
+  "clip_id": "2026-12-10_dbd2/d2_kobe.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-12T18:22:22-05:00",
+  "ts": "2026-12-12T20:19:50-05:00",
   "undone": 0,
   "meta": ""
  }
