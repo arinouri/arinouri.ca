@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:17:49+00:00",
+ "generated": "2026-12-14T02:16:38+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -481,7 +481,7 @@
    "folder": "2026-12-10_dbd2",
    "file": "d2_doctor.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "every time i go to my family doctor",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -494,7 +494,7 @@
    "feedback_at": "",
    "slug": "d2doctor",
    "dupes": [],
-   "updated_at": "2026-12-10T19:49:45-05:00",
+   "updated_at": "2026-12-13T20:22:30-05:00",
    "vid": "111173c37c21",
    "state": "yes",
    "media": "media/111173c37c21.1080.mp4",
@@ -506,7 +506,7 @@
    "folder": "2026-12-10_dbd2",
    "file": "d2_butt.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "did you guys hear the part where i said in the butt?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -519,7 +519,7 @@
    "feedback_at": "",
    "slug": "d2butt",
    "dupes": [],
-   "updated_at": "2026-12-10T19:49:45-05:00",
+   "updated_at": "2026-12-13T20:22:30-05:00",
    "vid": "fecc81bec5f2",
    "state": "yes",
    "media": "media/fecc81bec5f2.1080.mp4",
@@ -1574,7 +1574,7 @@
    "state": "yes",
    "media": "media/febe75c78098.1080.mp4",
    "thumb": "media/thumbs/febe75c78098.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/shameless_stay.mp4",
@@ -4941,11 +4941,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 634,
-  "clip_id": "2026-12-10_dbd2/d2_alpha.mp4",
+  "id": 636,
+  "clip_id": "2026-12-10_dbd2/d2_butt.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-13T18:16:08-05:00",
+  "ts": "2026-12-13T20:22:30-05:00",
   "undone": 0,
   "meta": ""
  }
