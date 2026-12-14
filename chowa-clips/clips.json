@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T04:45:02+00:00",
+ "generated": "2026-12-14T05:13:31+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -156,7 +156,7 @@
    "folder": "2026-12-12_remine",
    "file": "fn3_beard.mp4",
    "kind": "short",
-   "status": "pending",
+   "status": "approved",
    "title": "people bleach their beards?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -169,10 +169,10 @@
    "feedback_at": "",
    "slug": "fn3beard",
    "dupes": [],
-   "updated_at": "2026-12-13T15:55:39-05:00",
+   "updated_at": "2026-12-13T23:45:30-05:00",
    "vid": "302c17836bef",
-   "state": "pending",
-   "media": "media/302c17836bef.mp4",
+   "state": "yes",
+   "media": "media/302c17836bef.1080.mp4",
    "thumb": "media/thumbs/302c17836bef.jpg",
    "hosted": true
   },
@@ -181,7 +181,7 @@
    "folder": "2026-12-12_remine",
    "file": "fn3_car.mp4",
    "kind": "short",
-   "status": "pending",
+   "status": "approved",
    "title": "you're telling me you shattered my car window, bro?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -194,10 +194,10 @@
    "feedback_at": "",
    "slug": "fn3car",
    "dupes": [],
-   "updated_at": "2026-12-13T15:55:39-05:00",
+   "updated_at": "2026-12-13T23:45:30-05:00",
    "vid": "c4e9d9a05dd7",
-   "state": "pending",
-   "media": "media/c4e9d9a05dd7.mp4",
+   "state": "yes",
+   "media": "media/c4e9d9a05dd7.1080.mp4",
    "thumb": "media/thumbs/c4e9d9a05dd7.jpg",
    "hosted": true
   },
@@ -4705,9 +4705,9 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-13",
-  "today_count": 10,
-  "today_met": true,
+  "today": "2026-12-14",
+  "today_count": 0,
+  "today_met": false,
   "current": 1,
   "best": 2,
   "cycle_progress": 1,
@@ -4717,9 +4717,9 @@
    {
     "date": "2026-12-13",
     "dow": "S",
-    "count": 10,
+    "count": 12,
     "met": true,
-    "today": true,
+    "today": false,
     "future": false
    },
    {
@@ -4727,8 +4727,8 @@
     "dow": "M",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-15",
@@ -4773,13 +4773,6 @@
   ],
   "last7": [
    {
-    "date": "2026-12-07",
-    "dow": "Mon",
-    "count": 25,
-    "met": true,
-    "today": false
-   },
-   {
     "date": "2026-12-08",
     "dow": "Tue",
     "count": 0,
@@ -4817,8 +4810,15 @@
    {
     "date": "2026-12-13",
     "dow": "Sun",
-    "count": 10,
+    "count": 12,
     "met": true,
+    "today": false
+   },
+   {
+    "date": "2026-12-14",
+    "dow": "Mon",
+    "count": 0,
+    "met": false,
     "today": true
    }
   ],
@@ -4841,11 +4841,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 643,
-  "clip_id": "2026-12-12_remine/fn3_diamond.mp4",
+  "id": 645,
+  "clip_id": "2026-12-12_remine/fn3_car.mp4",
   "prev_status": "pending",
   "new_status": "approved",
-  "ts": "2026-12-13T23:44:59-05:00",
+  "ts": "2026-12-13T23:45:30-05:00",
   "undone": 0,
   "meta": ""
  }
