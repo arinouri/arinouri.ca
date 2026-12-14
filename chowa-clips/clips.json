@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:13:37+00:00",
+ "generated": "2026-12-14T19:19:32+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -1524,7 +1524,7 @@
    "state": "yes",
    "media": "media/4957998e3ee1.1080.mp4",
    "thumb": "media/thumbs/4957998e3ee1.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/nerd_touch.mp4",
