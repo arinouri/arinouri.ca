@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-14T19:19:32+00:00",
+ "generated": "2026-12-14T20:15:17+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
    "folder": "2026-12-12_remine",
    "file": "fn2_man.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "guys, i think as a man, i'd be attractive as hell",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -19,7 +19,7 @@
    "feedback_at": "",
    "slug": "fn2man",
    "dupes": [],
-   "updated_at": "2026-12-13T15:16:47-05:00",
+   "updated_at": "2026-12-14T15:15:01-05:00",
    "vid": "671101d8d5ef",
    "state": "yes",
    "media": "media/671101d8d5ef.1080.mp4",
@@ -4841,11 +4841,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 646,
-  "clip_id": "2026-12-10_dbd2/d2_curd.mp4",
+  "id": 647,
+  "clip_id": "2026-12-12_remine/fn2_man.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-14T11:22:07-05:00",
+  "ts": "2026-12-14T15:15:01-05:00",
   "undone": 0,
   "meta": ""
  }
