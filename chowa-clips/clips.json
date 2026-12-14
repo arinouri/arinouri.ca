@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T21:13:35+00:00",
+ "generated": "2026-12-14T23:17:30+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -1724,7 +1724,7 @@
    "state": "yes",
    "media": "media/81586b78311a.1080.mp4",
    "thumb": "media/thumbs/81586b78311a.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/backhand_fronthand.mp4",
