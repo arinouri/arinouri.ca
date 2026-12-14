@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T05:13:31+00:00",
+ "generated": "2026-12-14T17:13:37+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -431,7 +431,7 @@
    "folder": "2026-12-10_dbd2",
    "file": "d2_curd.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "you are a curd",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -444,7 +444,7 @@
    "feedback_at": "",
    "slug": "d2curd",
    "dupes": [],
-   "updated_at": "2026-12-10T19:49:45-05:00",
+   "updated_at": "2026-12-14T11:22:07-05:00",
    "vid": "4b47e4150fcc",
    "state": "yes",
    "media": "media/4b47e4150fcc.1080.mp4",
@@ -4841,11 +4841,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 645,
-  "clip_id": "2026-12-12_remine/fn3_car.mp4",
-  "prev_status": "pending",
-  "new_status": "approved",
-  "ts": "2026-12-13T23:45:30-05:00",
+  "id": 646,
+  "clip_id": "2026-12-10_dbd2/d2_curd.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-14T11:22:07-05:00",
   "undone": 0,
   "meta": ""
  }
