@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:56:24+00:00",
+ "generated": "2026-12-14T00:17:49+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -456,7 +456,7 @@
    "folder": "2026-12-10_dbd2",
    "file": "d2_alpha.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i don't need to wear something to be an alpha",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -469,7 +469,7 @@
    "feedback_at": "",
    "slug": "d2alpha",
    "dupes": [],
-   "updated_at": "2026-12-10T19:49:45-05:00",
+   "updated_at": "2026-12-13T18:16:08-05:00",
    "vid": "7e6b34b564ee",
    "state": "yes",
    "media": "media/7e6b34b564ee.1080.mp4",
@@ -1474,7 +1474,7 @@
    "state": "yes",
    "media": "media/40206e24b8c7.1080.mp4",
    "thumb": "media/thumbs/40206e24b8c7.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/lebron_oneball.mp4",
@@ -1549,7 +1549,7 @@
    "state": "yes",
    "media": "media/2532249e8b04.1080.mp4",
    "thumb": "media/thumbs/2532249e8b04.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/drip_luffy.mp4",
@@ -4941,11 +4941,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 633,
-  "clip_id": "2026-12-12_remine/fn2_quentin.mp4",
-  "prev_status": "pending",
-  "new_status": "approved",
-  "ts": "2026-12-13T15:17:48-05:00",
+  "id": 634,
+  "clip_id": "2026-12-10_dbd2/d2_alpha.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-13T18:16:08-05:00",
   "undone": 0,
   "meta": ""
  }
