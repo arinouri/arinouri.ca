@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T23:17:30+00:00",
+ "generated": "2026-12-15T00:15:36+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -31,7 +31,7 @@
    "folder": "2026-12-12_remine",
    "file": "fn2_yapper.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "bro, why is my screen getting taken over?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -44,7 +44,7 @@
    "feedback_at": "",
    "slug": "fn2yapper",
    "dupes": [],
-   "updated_at": "2026-12-13T15:17:17-05:00",
+   "updated_at": "2026-12-14T18:21:45-05:00",
    "vid": "f04ba2a8e683",
    "state": "yes",
    "media": "media/f04ba2a8e683.1080.mp4",
@@ -56,7 +56,7 @@
    "folder": "2026-12-12_remine",
    "file": "fn2_quentin.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "did you guys pick up a picture of quentin?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -69,7 +69,7 @@
    "feedback_at": "",
    "slug": "fn2quentin",
    "dupes": [],
-   "updated_at": "2026-12-13T15:17:48-05:00",
+   "updated_at": "2026-12-14T18:21:45-05:00",
    "vid": "c162f169cf9e",
    "state": "yes",
    "media": "media/c162f169cf9e.1080.mp4",
@@ -4841,11 +4841,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 647,
-  "clip_id": "2026-12-12_remine/fn2_man.mp4",
+  "id": 649,
+  "clip_id": "2026-12-12_remine/fn2_quentin.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-14T15:15:01-05:00",
+  "ts": "2026-12-14T18:21:45-05:00",
   "undone": 0,
   "meta": ""
  }
