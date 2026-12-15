@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T00:15:36+00:00",
+ "generated": "2026-12-15T02:20:19+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -81,7 +81,7 @@
    "folder": "2026-12-12_remine",
    "file": "fn3_dbdscared.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "no! i'm scared! stop it!",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #deadbydaylight #dbd",
@@ -94,7 +94,7 @@
    "feedback_at": "",
    "slug": "fn3dbdscared",
    "dupes": [],
-   "updated_at": "2026-12-13T23:44:59-05:00",
+   "updated_at": "2026-12-14T20:17:13-05:00",
    "vid": "f9a64a0c6c5c",
    "state": "yes",
    "media": "media/f9a64a0c6c5c.1080.mp4",
@@ -524,7 +524,7 @@
    "state": "yes",
    "media": "media/9e3ebb39dcdf.1080.mp4",
    "thumb": "media/thumbs/9e3ebb39dcdf.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-07_fortnite/fn_monkey.mp4",
@@ -1749,7 +1749,7 @@
    "state": "yes",
    "media": "media/f8935b9eec70.1080.mp4",
    "thumb": "media/thumbs/f8935b9eec70.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-19_pirate/diego_minor.mp4",
@@ -4841,11 +4841,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 649,
-  "clip_id": "2026-12-12_remine/fn2_quentin.mp4",
+  "id": 650,
+  "clip_id": "2026-12-12_remine/fn3_dbdscared.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-14T18:21:45-05:00",
+  "ts": "2026-12-14T20:17:13-05:00",
   "undone": 0,
   "meta": ""
  }
