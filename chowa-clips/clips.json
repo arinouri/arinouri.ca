@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T21:13:55+00:00",
+ "generated": "2026-12-15T23:17:52+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -156,7 +156,7 @@
    "folder": "2026-12-12_remine",
    "file": "fn3_beard.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "people bleach their beards?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -169,7 +169,7 @@
    "feedback_at": "",
    "slug": "fn3beard",
    "dupes": [],
-   "updated_at": "2026-12-13T23:45:30-05:00",
+   "updated_at": "2026-12-15T18:14:54-05:00",
    "vid": "302c17836bef",
    "state": "yes",
    "media": "media/302c17836bef.1080.mp4",
@@ -4841,11 +4841,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 652,
-  "clip_id": "2026-12-12_remine/fn3_diamond.mp4",
+  "id": 653,
+  "clip_id": "2026-12-12_remine/fn3_beard.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-15T15:22:49-05:00",
+  "ts": "2026-12-15T18:14:54-05:00",
   "undone": 0,
   "meta": ""
  }
