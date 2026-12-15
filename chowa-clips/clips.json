@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:11:35+00:00",
+ "generated": "2026-12-15T21:13:55+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -131,7 +131,7 @@
    "folder": "2026-12-12_remine",
    "file": "fn3_diamond.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "you guys are gonna really learn a lesson from me",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -144,7 +144,7 @@
    "feedback_at": "",
    "slug": "fn3diamond",
    "dupes": [],
-   "updated_at": "2026-12-13T23:44:59-05:00",
+   "updated_at": "2026-12-15T15:22:49-05:00",
    "vid": "9bd2f0852dde",
    "state": "yes",
    "media": "media/9bd2f0852dde.1080.mp4",
@@ -4841,11 +4841,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 651,
-  "clip_id": "2026-12-12_remine/fn3_ytchase.mp4",
+  "id": 652,
+  "clip_id": "2026-12-12_remine/fn3_diamond.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-15T11:20:46-05:00",
+  "ts": "2026-12-15T15:22:49-05:00",
   "undone": 0,
   "meta": ""
  }
