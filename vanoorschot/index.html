@@ -30,7 +30,7 @@
     <nav class="section-nav" aria-label="On this page"><a href="#paper">The paper</a><a href="#timeline">Timeline</a><a href="#compare">Comparison</a><a href="#walkthrough">Passkeys</a><a href="#questions">Open questions</a><a href="#references">References</a></nav>
 
     <section id="paper" class="section intro-grid" aria-labelledby="paper-heading">
-      <div><p class="section-number">01 / Background</p><h2 id="paper-heading">A better question than<br>“Is it more secure?”</h2></div>
+      <div><p class="section-number">01 / Background</p><h2 id="paper-heading">About the paper</h2></div>
       <div class="prose">
         <p>In <em>The Quest to Replace Passwords</em> (IEEE Security &amp; Privacy, May 2012), Joseph Bonneau, Cormac Herley, Paul C. van Oorschot and Frank Stajano compared web authentication using <strong>25 benefits across usability, deployability and security</strong>. Their point was practical: a replacement must work for people and websites, as well as resist attacks. <a href="#ref-quest" class="cite" aria-label="Reference 1">[1]</a></p>
         <p>The paper found that none of the schemes it evaluated retained all the benefits of legacy passwords. That is a finding about the paper’s 2012 comparison, not a verdict on every later technology. In 2026, the paper received an <strong>IEEE S&amp;P Test of Time Award</strong>. <a href="#ref-award" class="cite" aria-label="Reference 2">[2]</a></p>
@@ -40,7 +40,7 @@
     </section>
 
     <section id="timeline" class="section" aria-labelledby="timeline-heading">
-      <div class="section-heading"><div><p class="section-number">02 / A short history</p><h2 id="timeline-heading">From comparison to passkeys.</h2></div><p class="section-aside">Select an event for context.<br>Milestones, not a complete history.</p></div>
+      <div class="section-heading"><div><p class="section-number">02 / A short history</p><h2 id="timeline-heading">Authentication timeline</h2></div><p class="section-aside">Select an event for context.<br>Milestones, not a complete history.</p></div>
       <div class="timeline-list">
         <details open><summary><time datetime="2012-05">2012</time><span>The original framework</span><span class="detail-indicator" aria-hidden="true">+</span></summary><p>The May IEEE S&amp;P paper compares passwords, managers, graphical schemes, tokens, phone-assisted methods and other proposals. Its extended Cambridge technical report appeared in March. <a href="#ref-quest">[1]</a> <a href="#ref-report">[13]</a></p></details>
         <details><summary><time datetime="2014-12-09">2014</time><span>FIDO 1.0 specifications</span><span class="detail-indicator" aria-hidden="true">+</span></summary><p>FIDO announced final UAF and U2F 1.0 specifications on 9 December. These precede FIDO2; U2F security keys should not be confused with all modern passwordless passkey configurations. <a href="#ref-fido2014">[14]</a></p></details>
@@ -52,7 +52,7 @@
     </section>
 
     <section id="compare" class="section" aria-labelledby="compare-heading">
-      <div class="section-heading"><div><p class="section-number">03 / Explore the framework</p><h2 id="compare-heading">Compare the trade-offs.</h2></div><p class="section-aside">25 original criteria.<br>No overall score or winner.</p></div>
+      <div class="section-heading"><div><p class="section-number">03 / Explore the framework</p><h2 id="compare-heading">Compare authentication methods</h2></div><p class="section-aside">25 original criteria.<br>No overall score or winner.</p></div>
       <p class="section-intro">Choose two methods, then select a rating to see what it assumes. The password column preserves the paper’s historical baseline; the other columns are <strong>exploratory assessments for the configurations below</strong>, not ratings by the original authors or results of a user study.</p>
       <noscript><p class="notice">The interactive comparison and walkthrough need JavaScript. The research context, open questions and linked papers remain available below.</p></noscript>
       <div id="comparison-app" hidden>
@@ -72,7 +72,7 @@
     </section>
 
     <section id="walkthrough" class="section" aria-labelledby="walkthrough-heading">
-      <div class="section-heading"><div><p class="section-number">04 / A conceptual walkthrough</p><h2 id="walkthrough-heading">What does a passkey change?</h2></div><p class="section-aside">A model, not a real sign-in.<br>No credentials or biometric data.</p></div>
+      <div class="section-heading"><div><p class="section-number">04 / A conceptual walkthrough</p><h2 id="walkthrough-heading">How passkeys work</h2></div><p class="section-aside">A model, not a real sign-in.<br>No credentials or biometric data.</p></div>
       <p class="section-intro">The website keeps a public key. The authenticator uses the matching private key to prove possession. A fresh challenge and relying-party binding make this different from sending a reusable password. <a href="#ref-webauthn">[4]</a></p>
       <div id="walkthrough-app" class="walkthrough-app" hidden>
         <div class="walkthrough-toolbar"><fieldset class="mode-picker"><legend class="sr-only">Walkthrough mode</legend><label><input type="radio" name="ceremony" value="register" checked><span>Registration</span></label><label><input type="radio" name="ceremony" value="signin"><span>Sign-in</span></label></fieldset><button id="reset-demo" class="text-button" type="button">Start over ↺</button></div>
@@ -85,7 +85,7 @@
     </section>
 
     <section id="questions" class="section" aria-labelledby="questions-heading">
-      <p class="section-number">05 / What remains open</p><h2 id="questions-heading">The sign-in is only part of the system.</h2>
+      <p class="section-number">05 / What remains open</p><h2 id="questions-heading">Open research questions</h2>
       <p class="section-intro">Public-key authentication changes important attack paths. It does not, on its own, decide how a person returns after losing access, whether an interface is accessible, or which fallback a website accepts.</p>
       <div class="questions-grid">
         <article><span class="question-index">01</span><h3>Recovery after device loss</h3><p>A synced credential can survive one lost device. Losing the provider account, every device or all recovery factors is a different case. U8 measures recovery convenience; it does not establish recovery security. <a href="#ref-comparison">[3]</a> <a href="#ref-nist">[5]</a></p><p class="research-prompt">Possible study: map recovery paths for a small, authorized test service and identify where a weaker fallback restores access.</p></article>
@@ -96,7 +96,7 @@
       <p class="closing-note">A possible Honours direction: turn these configuration assumptions into a reproducible evaluation method, with evidence for each judgment. This page is a starting point for that question, not a completed research study.</p>
     </section>
 
-    <section id="references" class="section references" aria-labelledby="references-heading"><div class="section-heading"><div><p class="section-number">06 / Sources &amp; further reading</p><h2 id="references-heading">Follow the evidence.</h2></div><p class="section-aside">Source review: December 2026.<br>Original works remain with their authors.</p></div>
+    <section id="references" class="section references" aria-labelledby="references-heading"><div class="section-heading"><div><p class="section-number">06 / Sources &amp; further reading</p><h2 id="references-heading">References</h2></div><p class="section-aside">Source review: December 2026.<br>Original works remain with their authors.</p></div>
       <ol class="reference-list">
         <li id="ref-quest"><span class="ref-authors">Joseph Bonneau, Cormac Herley, Paul C. van Oorschot and Frank Stajano.</span> <a href="https://people.scs.carleton.ca/~paulv/papers/oakland2012-author-copy.pdf">The Quest to Replace Passwords: A Framework for Comparative Evaluation of Web Authentication Schemes.</a> IEEE S&amp;P, 2012. <a href="https://doi.org/10.1109/SP.2012.44">DOI</a>. <span class="ref-note">Framework, definitions and historical password baseline; especially Sections II–III.</span></li>
         <li id="ref-award"><span class="ref-authors">IEEE Symposium on Security and Privacy.</span> <a href="https://sp2026.ieee-security.org/awards_tot.html">2026 Test of Time Awards.</a> <span class="ref-note">Official recognition of the 2012 paper and all four authors.</span></li>
@@ -107,7 +107,7 @@
         <li id="ref-deployment"><span class="ref-authors">Leona Lassak, Elleen Pan, Blase Ur and Maximilian Golla.</span> <a href="https://www.usenix.org/system/files/usenixsecurity24-lassak.pdf">Why Aren’t We Using Passkeys? Obstacles Companies Face Deploying FIDO2 Passwordless Authentication.</a> USENIX Security, 2024. <span class="ref-note">Qualitative company interviews; not a population-wide measure of adoption or usability.</span></li>
         <li id="ref-downgrade"><span class="ref-authors">Enis Ulqinaku, Hala Assal, AbdelRahman Abdou, Sonia Chiasson and Srdjan Čapkun.</span> <a href="https://www.usenix.org/system/files/sec21-ulqinaku.pdf">Is Real-time Phishing Eliminated with FIDO? Social Engineering Downgrade Attacks against FIDO Protocols.</a> USENIX Security, 2021. <span class="ref-note">Fallback and downgrade risks, rather than a break of FIDO cryptography.</span></li>
         <li id="ref-wcag"><span class="ref-authors">W3C Web Accessibility Initiative.</span> <a href="https://www.w3.org/WAI/WCAG22/Understanding/accessible-authentication-minimum.html">Understanding SC 3.3.8: Accessible Authentication (Minimum).</a> WCAG 2.2. <span class="ref-note">A broader modern accessibility lens than the 2012 physical-accessibility benefit.</span></li>
-        <li id="ref-evolution"><span class="ref-authors">Joseph Bonneau, Cormac Herley, Paul C. van Oorschot and Frank Stajano.</span> <a href="https://www.scs.carleton.ca/~paulv/papers/CACM2015-imperfect-authorcopy.pdf">Passwords and the Evolution of Imperfect Authentication.</a> Communications of the ACM, 2015. <span class="ref-note">Further reading on why authentication evolves through practical compromises.</span></li>
+        <li id="ref-evolution"><span class="ref-authors">Joseph Bonneau, Cormac Herley, Paul C. van Oorschot and Frank Stajano.</span> <a href="https://people.scs.carleton.ca/~paulv/papers/CACM2015-imperfect-authorcopy.pdf">Passwords and the Evolution of Imperfect Authentication.</a> Communications of the ACM, 2015. <span class="ref-note">Further reading on why authentication evolves through practical compromises.</span></li>
         <li id="ref-pccp"><span class="ref-authors">Sonia Chiasson, Elizabeth Stobert, Alain Forget, Robert Biddle and Paul C. van Oorschot.</span> <a href="https://people.scs.carleton.ca/~paulv/papers/pccp-tdsc-author.pdf">Persuasive Cued Click-Points: Design, Implementation, and Evaluation of a Knowledge-Based Authentication Mechanism.</a> IEEE TDSC 9(2), 2012. <span class="ref-note">Graphical password design and user choice.</span></li>
         <li id="ref-textbook"><span class="ref-authors">Paul C. van Oorschot.</span> <a href="https://people.scs.carleton.ca/~paulv/toolsjewels/">Computer Security and the Internet: Tools and Jewels.</a> Author’s textbook materials. <a href="https://people.scs.carleton.ca/~paulv/toolsjewels/TJrev1/ch3-rev1.pdf">Chapter 3: User Authentication—Passwords, Biometrics and Alternatives</a>; <a href="https://people.scs.carleton.ca/~paulv/toolsjewels/TJrev1/ch4-rev1.pdf">Chapter 4: Authentication Protocols and Key Establishment</a>. <span class="ref-note">Public author-hosted chapter revisions for background study, not a claim to reproduce the complete second edition.</span></li>
         <li id="ref-report"><span class="ref-authors">Bonneau, Herley, van Oorschot and Stajano.</span> <a href="https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-817.pdf">The Quest to Replace Passwords, extended version.</a> University of Cambridge Technical Report 817, March 2012.</li>
