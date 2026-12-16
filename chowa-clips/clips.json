@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:19:00+00:00",
+ "generated": "2026-12-16T02:17:01+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -181,7 +181,7 @@
    "folder": "2026-12-12_remine",
    "file": "fn3_car.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "you're telling me you shattered my car window, bro?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -194,7 +194,7 @@
    "feedback_at": "",
    "slug": "fn3car",
    "dupes": [],
-   "updated_at": "2026-12-13T23:45:30-05:00",
+   "updated_at": "2026-12-15T20:24:43-05:00",
    "vid": "c4e9d9a05dd7",
    "state": "yes",
    "media": "media/c4e9d9a05dd7.1080.mp4",
@@ -949,7 +949,7 @@
    "state": "yes",
    "media": "media/ab655a9f125d.1080.mp4",
    "thumb": "media/thumbs/ab655a9f125d.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-11-23_rawfish/f_firstbite.mp4",
@@ -4841,11 +4841,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 653,
-  "clip_id": "2026-12-12_remine/fn3_beard.mp4",
+  "id": 654,
+  "clip_id": "2026-12-12_remine/fn3_car.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-15T18:14:54-05:00",
+  "ts": "2026-12-15T20:24:43-05:00",
   "undone": 0,
   "meta": ""
  }
