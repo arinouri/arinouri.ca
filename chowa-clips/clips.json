@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:19:59+00:00",
+ "generated": "2026-12-17T00:19:17+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -799,7 +799,7 @@
    "state": "yes",
    "media": "media/d2fc192fc9b1.1080.mp4",
    "thumb": "media/thumbs/d2fc192fc9b1.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-04_dbd/dbd_fingerprints.mp4",
@@ -849,7 +849,7 @@
    "state": "yes",
    "media": "media/b47c098bc5f1.1080.mp4",
    "thumb": "media/thumbs/b47c098bc5f1.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-04_dbd/dbd_lookbehind.mp4",
