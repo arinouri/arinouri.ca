@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T05:18:41+00:00",
+ "generated": "2026-12-19T19:11:31+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -924,7 +924,7 @@
    "state": "yes",
    "media": "media/d6abc2d783c2.1080.mp4",
    "thumb": "media/thumbs/d6abc2d783c2.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-02_recut/f_ariangag_r3.mp4",
