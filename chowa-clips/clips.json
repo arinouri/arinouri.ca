@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:16:47+00:00",
+ "generated": "2026-12-19T02:14:28+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -874,7 +874,7 @@
    "state": "yes",
    "media": "media/a551f6a3c225.1080.mp4",
    "thumb": "media/thumbs/a551f6a3c225.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-04_dbd/dbd_bullying.mp4",
@@ -899,7 +899,7 @@
    "state": "yes",
    "media": "media/32a89f3c14e4.1080.mp4",
    "thumb": "media/thumbs/32a89f3c14e4.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-04_dbd/dbd_exittease.mp4",
