@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T00:19:06+00:00",
+ "generated": "2026-12-20T02:13:58+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -274,7 +274,7 @@
    "state": "yes",
    "media": "media/a9edb6d7956b.1080.mp4",
    "thumb": "media/thumbs/a9edb6d7956b.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-10_dbd2/d2_mcd.mp4",
