@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T20:18:35+00:00",
+ "generated": "2026-12-20T00:19:06+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -224,7 +224,7 @@
    "state": "yes",
    "media": "media/55c04f0321a4.1080.mp4",
    "thumb": "media/thumbs/55c04f0321a4.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-10_dbd2/d2_notplay.mp4",
@@ -299,7 +299,7 @@
    "state": "yes",
    "media": "media/9e7aa4f81bae.1080.mp4",
    "thumb": "media/thumbs/9e7aa4f81bae.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-10_dbd2/d2_aura.mp4",
