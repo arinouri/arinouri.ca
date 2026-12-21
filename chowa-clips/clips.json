@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:16:14+00:00",
+ "generated": "2026-12-21T02:12:28+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -399,7 +399,7 @@
    "state": "yes",
    "media": "media/111173c37c21.1080.mp4",
    "thumb": "media/thumbs/111173c37c21.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-10_dbd2/d2_butt.mp4",
@@ -424,7 +424,7 @@
    "state": "yes",
    "media": "media/fecc81bec5f2.1080.mp4",
    "thumb": "media/thumbs/fecc81bec5f2.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-10_dbd2/d2_curd.mp4",
