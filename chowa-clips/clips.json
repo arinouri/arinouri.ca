@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T17:12:12+00:00",
+ "generated": "2026-12-21T21:19:10+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -24,7 +24,7 @@
    "state": "yes",
    "media": "media/671101d8d5ef.1080.mp4",
    "thumb": "media/thumbs/671101d8d5ef.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-12_remine/fn2_yapper.mp4",
