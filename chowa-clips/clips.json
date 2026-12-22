@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T00:15:24+00:00",
+ "generated": "2026-12-22T02:11:11+00:00",
  "clips": [
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
@@ -99,7 +99,7 @@
    "state": "yes",
    "media": "media/f9a64a0c6c5c.1080.mp4",
    "thumb": "media/thumbs/f9a64a0c6c5c.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-12_remine/fn3_ytchase.mp4",
