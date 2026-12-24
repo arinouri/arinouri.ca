@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T14:41:43+00:00",
+ "generated": "2026-12-24T17:50:13+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -56,7 +56,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_anime.mp4",
    "kind": "short",
-   "status": "pending",
+   "status": "approved",
    "title": "what are you, in an anime?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -69,10 +69,10 @@
    "feedback_at": "",
    "slug": "fn4anime",
    "dupes": [],
-   "updated_at": "2026-12-24T09:14:30-05:00",
+   "updated_at": "2026-12-24T12:50:08-05:00",
    "vid": "4fec286ff870",
-   "state": "pending",
-   "media": "media/4fec286ff870.mp4",
+   "state": "yes",
+   "media": "media/4fec286ff870.1080.mp4",
    "thumb": "media/thumbs/4fec286ff870.jpg",
    "hosted": true
   },
@@ -81,7 +81,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_kid.mp4",
    "kind": "short",
-   "status": "pending",
+   "status": "approved",
    "title": "i am not meant to take care of children",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -94,10 +94,10 @@
    "feedback_at": "",
    "slug": "fn4kid",
    "dupes": [],
-   "updated_at": "2026-12-24T09:14:30-05:00",
+   "updated_at": "2026-12-24T12:50:08-05:00",
    "vid": "c0bdda19358b",
-   "state": "pending",
-   "media": "media/c0bdda19358b.mp4",
+   "state": "yes",
+   "media": "media/c0bdda19358b.1080.mp4",
    "thumb": "media/thumbs/c0bdda19358b.jpg",
    "hosted": true
   },
@@ -106,7 +106,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_titan.mp4",
    "kind": "short",
-   "status": "pending",
+   "status": "approved",
    "title": "i would literally just skip the fight scenes",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -119,19 +119,19 @@
    "feedback_at": "",
    "slug": "fn4titan",
    "dupes": [],
-   "updated_at": "2026-12-24T09:40:39-05:00",
+   "updated_at": "2026-12-24T12:50:08-05:00",
    "vid": "0ad0cac381b3",
-   "state": "pending",
-   "media": "media/0ad0cac381b3.mp4",
+   "state": "yes",
+   "media": "media/0ad0cac381b3.1080.mp4",
    "thumb": "media/thumbs/0ad0cac381b3.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-24_fortnite/fn4_angel.mp4",
    "folder": "2026-12-24_fortnite",
    "file": "fn4_angel.mp4",
    "kind": "short",
-   "status": "pending",
+   "status": "approved",
    "title": "i have the voice of an angel",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -144,19 +144,19 @@
    "feedback_at": "",
    "slug": "fn4angel",
    "dupes": [],
-   "updated_at": "2026-12-24T09:26:06-05:00",
+   "updated_at": "2026-12-24T12:50:08-05:00",
    "vid": "7b37c548fbda",
-   "state": "pending",
-   "media": "media/7b37c548fbda.mp4",
+   "state": "yes",
+   "media": "media/7b37c548fbda.1080.mp4",
    "thumb": "media/thumbs/7b37c548fbda.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-24_fortnite/fn4_piss.mp4",
    "folder": "2026-12-24_fortnite",
    "file": "fn4_piss.mp4",
    "kind": "short",
-   "status": "pending",
+   "status": "approved",
    "title": "you better stop your shit-talking, boy",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -169,12 +169,12 @@
    "feedback_at": "",
    "slug": "fn4piss",
    "dupes": [],
-   "updated_at": "2026-12-24T09:26:06-05:00",
+   "updated_at": "2026-12-24T12:50:08-05:00",
    "vid": "6b96f0190729",
-   "state": "pending",
-   "media": "media/6b96f0190729.mp4",
+   "state": "yes",
+   "media": "media/6b96f0190729.1080.mp4",
    "thumb": "media/thumbs/6b96f0190729.jpg",
-   "hosted": true
+   "hosted": false
   },
   {
    "id": "2026-12-24_fortnite/fn4_alien.mp4",
@@ -6406,19 +6406,19 @@
   "goal": 3,
   "timezone": "America/Toronto",
   "today": "2026-12-24",
-  "today_count": 0,
-  "today_met": false,
-  "current": 0,
+  "today_count": 5,
+  "today_met": true,
+  "current": 1,
   "best": 2,
-  "cycle_progress": 0,
+  "cycle_progress": 1,
   "reward_days": 7,
-  "days_to_reward": 7,
+  "days_to_reward": 6,
   "cycle_days": [
    {
     "date": "2026-12-24",
     "dow": "T",
-    "count": 0,
-    "met": false,
+    "count": 5,
+    "met": true,
     "today": true,
     "future": false
    },
@@ -6517,8 +6517,8 @@
    {
     "date": "2026-12-24",
     "dow": "Thu",
-    "count": 0,
-    "met": false,
+    "count": 5,
+    "met": true,
     "today": true
    }
   ],
@@ -6541,11 +6541,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 654,
-  "clip_id": "2026-12-12_remine/fn3_car.mp4",
-  "prev_status": "approved",
-  "new_status": "posted",
-  "ts": "2026-12-15T20:24:43-05:00",
+  "id": 659,
+  "clip_id": "2026-12-24_fortnite/fn4_piss.mp4",
+  "prev_status": "pending",
+  "new_status": "approved",
+  "ts": "2026-12-24T12:50:08-05:00",
   "undone": 0,
   "meta": ""
  }
