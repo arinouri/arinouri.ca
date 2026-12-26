@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:45:16+00:00",
+ "generated": "2026-12-26T20:43:58+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -31,7 +31,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_anime.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "what are you, in an anime?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -44,7 +44,7 @@
    "feedback_at": "",
    "slug": "fn4anime",
    "dupes": [],
-   "updated_at": "2026-12-24T12:50:08-05:00",
+   "updated_at": "2026-12-26T15:28:35-05:00",
    "vid": "4fec286ff870",
    "state": "yes",
    "media": "media/4fec286ff870.1080.mp4",
@@ -6141,11 +6141,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 722,
-  "clip_id": "2026-12-24_fortnite/fn4_easy.mp4",
-  "prev_status": "pending",
-  "new_status": "approved",
-  "ts": "2026-12-26T02:18:56-05:00",
+  "id": 723,
+  "clip_id": "2026-12-24_fortnite/fn4_anime.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-26T15:28:35-05:00",
   "undone": 0,
   "meta": ""
  }
