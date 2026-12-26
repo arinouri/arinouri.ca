@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T20:43:58+00:00",
+ "generated": "2026-12-26T23:50:06+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -56,7 +56,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_kid.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i am not meant to take care of children",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -69,7 +69,7 @@
    "feedback_at": "",
    "slug": "fn4kid",
    "dupes": [],
-   "updated_at": "2026-12-24T12:50:08-05:00",
+   "updated_at": "2026-12-26T18:26:59-05:00",
    "vid": "c0bdda19358b",
    "state": "yes",
    "media": "media/c0bdda19358b.1080.mp4",
@@ -3902,6 +3902,31 @@
    "hosted": false
   },
   {
+   "id": "2026-10-31_volume2/bday_pigeonspies.mp4",
+   "folder": "2026-10-31_volume2",
+   "file": "bday_pigeonspies.mp4",
+   "kind": "short",
+   "status": "posted",
+   "title": "every single pigeon is a camera",
+   "caption": "",
+   "hashtags": "#chowaobby #conspiracy #funny #twitchclips",
+   "hook": "\"every pigeon is a camera\"",
+   "info": "(15.24s)\nSource: https://www.twitch.tv/videos/2858099369 @ 2:01:50–2:01:59 + 2:02:23–2:02:30 (streamed 2026-08-27)\nQC: 1080x1920, 6.9MB, contact sheet sheets/bday_pigeonspies.jpg; captions from gap-free source audio, QC33 text 96% / timing ±0.2s 96% / recall 96% / A-V lag 14ms — PASS",
+   "note": "",
+   "edited": 0,
+   "feedback_reasons": [],
+   "feedback_text": "",
+   "feedback_at": "",
+   "slug": "bdaypigeonspies",
+   "dupes": [],
+   "updated_at": "2026-12-26T18:26:59-05:00",
+   "vid": "df2c4c0865b8",
+   "state": "yes",
+   "media": "media/df2c4c0865b8.1080.mp4",
+   "thumb": "media/thumbs/df2c4c0865b8.jpg",
+   "hosted": true
+  },
+  {
    "id": "2026-10-31_volume/talk_iwoulddothat.mp4",
    "folder": "2026-10-31_volume",
    "file": "talk_iwoulddothat.mp4",
@@ -6141,11 +6166,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 723,
-  "clip_id": "2026-12-24_fortnite/fn4_anime.mp4",
-  "prev_status": "approved",
+  "id": 725,
+  "clip_id": "2026-10-31_volume2/bday_pigeonspies.mp4",
+  "prev_status": "rejected",
   "new_status": "posted",
-  "ts": "2026-12-26T15:28:35-05:00",
+  "ts": "2026-12-26T18:26:59-05:00",
   "undone": 0,
   "meta": ""
  }
