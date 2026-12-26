@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T18:38:12+00:00",
+ "generated": "2026-12-26T18:45:16+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -1149,7 +1149,7 @@
    "state": "yes",
    "media": "media/4fc71143031a.1080.mp4",
    "thumb": "media/thumbs/4fc71143031a.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_chap2.mp4",
