@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T07:45:34+00:00",
+ "generated": "2026-12-26T18:38:12+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -349,7 +349,7 @@
    "state": "yes",
    "media": "media/1df23228fe00.1080.mp4",
    "thumb": "media/thumbs/1df23228fe00.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_god.mp4",
@@ -374,7 +374,7 @@
    "state": "yes",
    "media": "media/dcbc7d8e04d0.1080.mp4",
    "thumb": "media/thumbs/dcbc7d8e04d0.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_icarly.mp4",
@@ -399,7 +399,7 @@
    "state": "yes",
    "media": "media/b8050d912d0c.1080.mp4",
    "thumb": "media/thumbs/b8050d912d0c.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_streak.mp4",
@@ -424,7 +424,7 @@
    "state": "yes",
    "media": "media/2ebec87ab64c.1080.mp4",
    "thumb": "media/thumbs/2ebec87ab64c.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_cookiesgf.mp4",
@@ -449,7 +449,7 @@
    "state": "yes",
    "media": "media/5bbec7285b8a.1080.mp4",
    "thumb": "media/thumbs/5bbec7285b8a.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_nevergoback.mp4",
@@ -474,7 +474,7 @@
    "state": "yes",
    "media": "media/9a4603bc33ef.1080.mp4",
    "thumb": "media/thumbs/9a4603bc33ef.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_invader.mp4",
@@ -499,7 +499,7 @@
    "state": "yes",
    "media": "media/51dbd670f68d.1080.mp4",
    "thumb": "media/thumbs/51dbd670f68d.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_bully.mp4",
@@ -524,7 +524,7 @@
    "state": "yes",
    "media": "media/5709ac9c60d0.1080.mp4",
    "thumb": "media/thumbs/5709ac9c60d0.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_vanilla.mp4",
@@ -549,7 +549,7 @@
    "state": "yes",
    "media": "media/0d996c45ebda.1080.mp4",
    "thumb": "media/thumbs/0d996c45ebda.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_easy.mp4",
@@ -574,7 +574,7 @@
    "state": "yes",
    "media": "media/931ece3826d5.1080.mp4",
    "thumb": "media/thumbs/931ece3826d5.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_potter.mp4",
@@ -599,7 +599,7 @@
    "state": "yes",
    "media": "media/048037749ae5.1080.mp4",
    "thumb": "media/thumbs/048037749ae5.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_spaghetti.mp4",
@@ -624,7 +624,7 @@
    "state": "yes",
    "media": "media/f46fedb7c981.1080.mp4",
    "thumb": "media/thumbs/f46fedb7c981.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_chocolates.mp4",
@@ -649,7 +649,7 @@
    "state": "yes",
    "media": "media/0d47ddc1d892.1080.mp4",
    "thumb": "media/thumbs/0d47ddc1d892.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_sister.mp4",
@@ -674,7 +674,7 @@
    "state": "yes",
    "media": "media/104e80146716.1080.mp4",
    "thumb": "media/thumbs/104e80146716.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_hero.mp4",
@@ -699,7 +699,7 @@
    "state": "yes",
    "media": "media/dda7d1c60b27.1080.mp4",
    "thumb": "media/thumbs/dda7d1c60b27.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_alpha.mp4",
@@ -724,7 +724,7 @@
    "state": "yes",
    "media": "media/965f44a9c136.1080.mp4",
    "thumb": "media/thumbs/965f44a9c136.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_goaded.mp4",
@@ -749,7 +749,7 @@
    "state": "yes",
    "media": "media/cd4c4db20513.1080.mp4",
    "thumb": "media/thumbs/cd4c4db20513.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_cookies.mp4",
@@ -774,7 +774,7 @@
    "state": "yes",
    "media": "media/17bd8954fb70.1080.mp4",
    "thumb": "media/thumbs/17bd8954fb70.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_mansplain.mp4",
@@ -799,7 +799,7 @@
    "state": "yes",
    "media": "media/c7d28478b6e2.1080.mp4",
    "thumb": "media/thumbs/c7d28478b6e2.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_ziplock.mp4",
@@ -824,7 +824,7 @@
    "state": "yes",
    "media": "media/3a73dc51b112.1080.mp4",
    "thumb": "media/thumbs/3a73dc51b112.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_brownie.mp4",
@@ -849,7 +849,7 @@
    "state": "yes",
    "media": "media/f2e26a1083c9.1080.mp4",
    "thumb": "media/thumbs/f2e26a1083c9.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_kim.mp4",
@@ -874,7 +874,7 @@
    "state": "yes",
    "media": "media/97aa2cd8b4ed.1080.mp4",
    "thumb": "media/thumbs/97aa2cd8b4ed.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_committed.mp4",
@@ -899,7 +899,7 @@
    "state": "yes",
    "media": "media/3636e072c8e8.1080.mp4",
    "thumb": "media/thumbs/3636e072c8e8.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_clipthat.mp4",
@@ -924,7 +924,7 @@
    "state": "yes",
    "media": "media/6154ba2cfa82.1080.mp4",
    "thumb": "media/thumbs/6154ba2cfa82.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_splits.mp4",
@@ -949,7 +949,7 @@
    "state": "yes",
    "media": "media/31eac739e554.1080.mp4",
    "thumb": "media/thumbs/31eac739e554.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_jesus.mp4",
@@ -974,7 +974,7 @@
    "state": "yes",
    "media": "media/ff1b7c7b23b3.1080.mp4",
    "thumb": "media/thumbs/ff1b7c7b23b3.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_thank.mp4",
@@ -999,7 +999,7 @@
    "state": "yes",
    "media": "media/5fd0f32b043e.1080.mp4",
    "thumb": "media/thumbs/5fd0f32b043e.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_panda.mp4",
@@ -1024,7 +1024,7 @@
    "state": "yes",
    "media": "media/40fc892e6e4a.1080.mp4",
    "thumb": "media/thumbs/40fc892e6e4a.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_nosinging.mp4",
@@ -1049,7 +1049,7 @@
    "state": "yes",
    "media": "media/3dd43aecabda.1080.mp4",
    "thumb": "media/thumbs/3dd43aecabda.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_chest.mp4",
@@ -1074,7 +1074,7 @@
    "state": "yes",
    "media": "media/082ad279fd43.1080.mp4",
    "thumb": "media/thumbs/082ad279fd43.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_bot.mp4",
@@ -1099,7 +1099,7 @@
    "state": "yes",
    "media": "media/17fd1eba70c3.1080.mp4",
    "thumb": "media/thumbs/17fd1eba70c3.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_sing.mp4",
@@ -1124,7 +1124,7 @@
    "state": "yes",
    "media": "media/b2cd588306ef.1080.mp4",
    "thumb": "media/thumbs/b2cd588306ef.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_mayo.mp4",
@@ -1149,7 +1149,7 @@
    "state": "yes",
    "media": "media/4fc71143031a.1080.mp4",
    "thumb": "media/thumbs/4fc71143031a.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_chap2.mp4",
