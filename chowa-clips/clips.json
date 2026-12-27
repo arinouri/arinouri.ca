@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-27T05:19:17+00:00",
+ "generated": "2026-12-27T23:49:51+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
    "folder": "2026-12-24_fortnite",
    "file": "fn4_lunges.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i did lunges next to the toilet",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -19,7 +19,7 @@
    "feedback_at": "",
    "slug": "fn4lunges",
    "dupes": [],
-   "updated_at": "2026-12-26T01:43:45-05:00",
+   "updated_at": "2026-12-27T18:19:32-05:00",
    "vid": "e17e22beccbf",
    "state": "yes",
    "media": "media/e17e22beccbf.1080.mp4",
@@ -156,7 +156,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_alien.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "no way someone actually has a movie called alien",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -169,7 +169,7 @@
    "feedback_at": "",
    "slug": "fn4alien",
    "dupes": [],
-   "updated_at": "2026-12-26T01:44:46-05:00",
+   "updated_at": "2026-12-27T18:19:32-05:00",
    "vid": "83d0a9df1c84",
    "state": "yes",
    "media": "media/83d0a9df1c84.1080.mp4",
@@ -6166,11 +6166,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 726,
-  "clip_id": "2026-12-24_fortnite/fn4_piss.mp4",
+  "id": 728,
+  "clip_id": "2026-12-24_fortnite/fn4_lunges.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-26T20:19:16-05:00",
+  "ts": "2026-12-27T18:19:32-05:00",
   "undone": 0,
   "meta": ""
  }
