@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T01:46:01+00:00",
+ "generated": "2026-12-27T05:19:17+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -6030,9 +6030,9 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-26",
-  "today_count": 63,
-  "today_met": true,
+  "today": "2026-12-27",
+  "today_count": 0,
+  "today_met": false,
   "current": 1,
   "best": 2,
   "cycle_progress": 1,
@@ -6044,7 +6044,7 @@
     "dow": "S",
     "count": 63,
     "met": true,
-    "today": true,
+    "today": false,
     "future": false
    },
    {
@@ -6052,8 +6052,8 @@
     "dow": "S",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-28",
@@ -6098,13 +6098,6 @@
   ],
   "last7": [
    {
-    "date": "2026-12-20",
-    "dow": "Sun",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
-   {
     "date": "2026-12-21",
     "dow": "Mon",
     "count": 0,
@@ -6144,6 +6137,13 @@
     "dow": "Sat",
     "count": 63,
     "met": true,
+    "today": false
+   },
+   {
+    "date": "2026-12-27",
+    "dow": "Sun",
+    "count": 0,
+    "met": false,
     "today": true
    }
   ],
