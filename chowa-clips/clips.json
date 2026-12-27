@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T23:50:06+00:00",
+ "generated": "2026-12-27T01:46:01+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -131,7 +131,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_piss.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "you better stop your shit-talking, boy",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -144,7 +144,7 @@
    "feedback_at": "",
    "slug": "fn4piss",
    "dupes": [],
-   "updated_at": "2026-12-24T12:50:08-05:00",
+   "updated_at": "2026-12-26T20:19:16-05:00",
    "vid": "6b96f0190729",
    "state": "yes",
    "media": "media/6b96f0190729.1080.mp4",
@@ -6166,11 +6166,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 725,
-  "clip_id": "2026-10-31_volume2/bday_pigeonspies.mp4",
-  "prev_status": "rejected",
+  "id": 726,
+  "clip_id": "2026-12-24_fortnite/fn4_piss.mp4",
+  "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-26T18:26:59-05:00",
+  "ts": "2026-12-26T20:19:16-05:00",
   "undone": 0,
   "meta": ""
  }
