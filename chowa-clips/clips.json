@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T01:50:48+00:00",
+ "generated": "2026-12-28T05:15:44+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -6030,38 +6030,22 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-27",
+  "today": "2026-12-28",
   "today_count": 0,
   "today_met": false,
-  "current": 1,
+  "current": 0,
   "best": 2,
-  "cycle_progress": 1,
+  "cycle_progress": 0,
   "reward_days": 7,
-  "days_to_reward": 6,
+  "days_to_reward": 7,
   "cycle_days": [
-   {
-    "date": "2026-12-26",
-    "dow": "S",
-    "count": 63,
-    "met": true,
-    "today": false,
-    "future": false
-   },
-   {
-    "date": "2026-12-27",
-    "dow": "S",
-    "count": 0,
-    "met": false,
-    "today": true,
-    "future": false
-   },
    {
     "date": "2026-12-28",
     "dow": "M",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-29",
@@ -6094,16 +6078,25 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2027-01-02",
+    "dow": "S",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
+   },
+   {
+    "date": "2027-01-03",
+    "dow": "S",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-12-21",
-    "dow": "Mon",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-12-22",
     "dow": "Tue",
@@ -6142,6 +6135,13 @@
    {
     "date": "2026-12-27",
     "dow": "Sun",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-28",
+    "dow": "Mon",
     "count": 0,
     "met": false,
     "today": true
