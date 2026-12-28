@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T21:47:43+00:00",
+ "generated": "2026-12-28T23:50:00+00:00",
  "clips": [
   {
    "id": "2026-12-28_seaofthieves/s28_mvp.mp4",
@@ -1006,7 +1006,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_titan.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i would literally just skip the fight scenes",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1019,7 +1019,7 @@
    "feedback_at": "",
    "slug": "fn4titan",
    "dupes": [],
-   "updated_at": "2026-12-24T12:50:08-05:00",
+   "updated_at": "2026-12-28T18:25:25-05:00",
    "vid": "0ad0cac381b3",
    "state": "yes",
    "media": "media/0ad0cac381b3.1080.mp4",
@@ -1181,7 +1181,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_cooking.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "am i muted right now?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1194,7 +1194,7 @@
    "feedback_at": "",
    "slug": "fn4cooking",
    "dupes": [],
-   "updated_at": "2026-12-26T01:46:48-05:00",
+   "updated_at": "2026-12-28T18:25:25-05:00",
    "vid": "25eb5f56226a",
    "state": "yes",
    "media": "media/25eb5f56226a.1080.mp4",
@@ -7091,11 +7091,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 770,
-  "clip_id": "2026-12-28_seaofthieves/s28_chud.mp4",
-  "prev_status": "pending",
-  "new_status": "approved",
-  "ts": "2026-12-28T16:47:39-05:00",
+  "id": 772,
+  "clip_id": "2026-12-24_fortnite/fn4_cooking.mp4",
+  "prev_status": "approved",
+  "new_status": "posted",
+  "ts": "2026-12-28T18:25:25-05:00",
   "undone": 0,
   "meta": ""
  }
