@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T05:15:44+00:00",
+ "generated": "2026-12-28T12:16:04+00:00",
  "clips": [
   {
    "id": "2026-12-24_fortnite/fn4_lunges.mp4",
@@ -1174,7 +1174,7 @@
    "state": "yes",
    "media": "media/955aeedbdbcf.1080.mp4",
    "thumb": "media/thumbs/955aeedbdbcf.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_walmart.mp4",
@@ -1199,7 +1199,7 @@
    "state": "yes",
    "media": "media/583af2fe8e78.1080.mp4",
    "thumb": "media/thumbs/583af2fe8e78.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_ketchup.mp4",
@@ -1224,7 +1224,7 @@
    "state": "yes",
    "media": "media/eb5de83af6db.1080.mp4",
    "thumb": "media/thumbs/eb5de83af6db.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_mama.mp4",
@@ -1249,7 +1249,7 @@
    "state": "yes",
    "media": "media/25a555cf169d.1080.mp4",
    "thumb": "media/thumbs/25a555cf169d.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_roster.mp4",
@@ -1274,7 +1274,7 @@
    "state": "yes",
    "media": "media/c67f97444486.1080.mp4",
    "thumb": "media/thumbs/c67f97444486.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-24_fortnite/fn4_gangster.mp4",
@@ -1299,7 +1299,7 @@
    "state": "yes",
    "media": "media/4d0c4d5c9a9b.1080.mp4",
    "thumb": "media/thumbs/4d0c4d5c9a9b.jpg",
-   "hosted": false
+   "hosted": true
   },
   {
    "id": "2026-12-12_remine/fn2_man.mp4",
