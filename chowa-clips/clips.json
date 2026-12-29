@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:45:49+00:00",
+ "generated": "2026-12-29T20:42:00+00:00",
  "clips": [
   {
    "id": "2026-12-28_seaofthieves/s28_mvp.mp4",
@@ -1856,7 +1856,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_splits.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "have you ever done the splits?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1869,7 +1869,7 @@
    "feedback_at": "",
    "slug": "fn4splits",
    "dupes": [],
-   "updated_at": "2026-12-26T02:00:57-05:00",
+   "updated_at": "2026-12-29T15:23:53-05:00",
    "vid": "31eac739e554",
    "state": "yes",
    "media": "media/31eac739e554.1080.mp4",
@@ -7091,11 +7091,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 774,
-  "clip_id": "2026-12-24_fortnite/fn4_coolgirl.mp4",
+  "id": 775,
+  "clip_id": "2026-12-24_fortnite/fn4_splits.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-29T11:24:09-05:00",
+  "ts": "2026-12-29T15:23:53-05:00",
   "undone": 0,
   "meta": ""
  }
