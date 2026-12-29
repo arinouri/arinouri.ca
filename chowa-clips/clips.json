@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:42:00+00:00",
+ "generated": "2026-12-29T23:45:02+00:00",
  "clips": [
   {
    "id": "2026-12-28_seaofthieves/s28_mvp.mp4",
@@ -1581,7 +1581,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_sister.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "your older sibling is so freaking cool",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1594,7 +1594,7 @@
    "feedback_at": "",
    "slug": "fn4sister",
    "dupes": [],
-   "updated_at": "2026-12-26T01:53:23-05:00",
+   "updated_at": "2026-12-29T18:17:27-05:00",
    "vid": "104e80146716",
    "state": "yes",
    "media": "media/104e80146716.1080.mp4",
@@ -7091,11 +7091,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 775,
-  "clip_id": "2026-12-24_fortnite/fn4_splits.mp4",
+  "id": 776,
+  "clip_id": "2026-12-24_fortnite/fn4_sister.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-29T15:23:53-05:00",
+  "ts": "2026-12-29T18:17:27-05:00",
   "undone": 0,
   "meta": ""
  }
