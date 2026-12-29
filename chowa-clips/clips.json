@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T05:14:15+00:00",
+ "generated": "2026-12-29T16:45:49+00:00",
  "clips": [
   {
    "id": "2026-12-28_seaofthieves/s28_mvp.mp4",
@@ -1106,7 +1106,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_coolgirl.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "my instagram handle used to be cool girl maria",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1119,7 +1119,7 @@
    "feedback_at": "",
    "slug": "fn4coolgirl",
    "dupes": [],
-   "updated_at": "2026-12-26T01:45:17-05:00",
+   "updated_at": "2026-12-29T11:24:09-05:00",
    "vid": "58641c82ebc8",
    "state": "yes",
    "media": "media/58641c82ebc8.1080.mp4",
@@ -7091,11 +7091,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 773,
-  "clip_id": "2026-12-24_fortnite/fn4_realman.mp4",
+  "id": 774,
+  "clip_id": "2026-12-24_fortnite/fn4_coolgirl.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-28T20:25:58-05:00",
+  "ts": "2026-12-29T11:24:09-05:00",
   "undone": 0,
   "meta": ""
  }
