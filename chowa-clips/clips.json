@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T01:41:40+00:00",
+ "generated": "2026-12-29T05:14:15+00:00",
  "clips": [
   {
    "id": "2026-12-28_seaofthieves/s28_mvp.mp4",
@@ -6955,9 +6955,9 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-28",
-  "today_count": 41,
-  "today_met": true,
+  "today": "2026-12-29",
+  "today_count": 0,
+  "today_met": false,
   "current": 1,
   "best": 2,
   "cycle_progress": 1,
@@ -6969,7 +6969,7 @@
     "dow": "M",
     "count": 41,
     "met": true,
-    "today": true,
+    "today": false,
     "future": false
    },
    {
@@ -6977,8 +6977,8 @@
     "dow": "T",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-30",
@@ -7023,13 +7023,6 @@
   ],
   "last7": [
    {
-    "date": "2026-12-22",
-    "dow": "Tue",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
-   {
     "date": "2026-12-23",
     "dow": "Wed",
     "count": 0,
@@ -7069,6 +7062,13 @@
     "dow": "Mon",
     "count": 41,
     "met": true,
+    "today": false
+   },
+   {
+    "date": "2026-12-29",
+    "dow": "Tue",
+    "count": 0,
+    "met": false,
     "today": true
    }
   ],
