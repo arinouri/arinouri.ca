@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T23:50:00+00:00",
+ "generated": "2026-12-29T01:41:40+00:00",
  "clips": [
   {
    "id": "2026-12-28_seaofthieves/s28_mvp.mp4",
@@ -1156,7 +1156,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_realman.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i'm gonna tell your parents you guys were not nice to me in high school",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1169,7 +1169,7 @@
    "feedback_at": "",
    "slug": "fn4realman",
    "dupes": [],
-   "updated_at": "2026-12-26T01:46:17-05:00",
+   "updated_at": "2026-12-28T20:25:58-05:00",
    "vid": "89ec067f7e6c",
    "state": "yes",
    "media": "media/89ec067f7e6c.1080.mp4",
@@ -7091,11 +7091,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 772,
-  "clip_id": "2026-12-24_fortnite/fn4_cooking.mp4",
+  "id": 773,
+  "clip_id": "2026-12-24_fortnite/fn4_realman.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-28T18:25:25-05:00",
+  "ts": "2026-12-28T20:25:58-05:00",
   "undone": 0,
   "meta": ""
  }
