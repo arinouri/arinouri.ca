@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T23:45:02+00:00",
+ "generated": "2026-12-30T01:45:50+00:00",
  "clips": [
   {
    "id": "2026-12-28_seaofthieves/s28_mvp.mp4",
@@ -1131,7 +1131,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_worser.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "my eyesight has been getting worser and worser",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1144,7 +1144,7 @@
    "feedback_at": "",
    "slug": "fn4worser",
    "dupes": [],
-   "updated_at": "2026-12-26T01:45:17-05:00",
+   "updated_at": "2026-12-29T20:21:43-05:00",
    "vid": "fd6120b87d2c",
    "state": "yes",
    "media": "media/fd6120b87d2c.1080.mp4",
@@ -1231,7 +1231,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_callouts.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "maria's callouts are crazy, bro",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1244,7 +1244,7 @@
    "feedback_at": "",
    "slug": "fn4callouts",
    "dupes": [],
-   "updated_at": "2026-12-26T01:47:49-05:00",
+   "updated_at": "2026-12-29T20:21:43-05:00",
    "vid": "b5c4e8831a7f",
    "state": "yes",
    "media": "media/b5c4e8831a7f.1080.mp4",
@@ -7091,11 +7091,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 776,
-  "clip_id": "2026-12-24_fortnite/fn4_sister.mp4",
+  "id": 778,
+  "clip_id": "2026-12-24_fortnite/fn4_worser.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-29T18:17:27-05:00",
+  "ts": "2026-12-29T20:21:43-05:00",
   "undone": 0,
   "meta": ""
  }
