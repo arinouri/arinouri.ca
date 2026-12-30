@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T18:51:01+00:00",
+ "generated": "2026-12-30T23:47:14+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -1931,7 +1931,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_tropical.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i am the tropical forces",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1944,7 +1944,7 @@
    "feedback_at": "",
    "slug": "fn4tropical",
    "dupes": [],
-   "updated_at": "2026-12-26T01:47:49-05:00",
+   "updated_at": "2026-12-30T18:22:27-05:00",
    "vid": "1df23228fe00",
    "state": "yes",
    "media": "media/1df23228fe00.1080.mp4",
@@ -1981,7 +1981,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_icarly.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "no, i had friends",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1994,7 +1994,7 @@
    "feedback_at": "",
    "slug": "fn4icarly",
    "dupes": [],
-   "updated_at": "2026-12-26T01:48:50-05:00",
+   "updated_at": "2026-12-30T18:22:27-05:00",
    "vid": "b8050d912d0c",
    "state": "yes",
    "media": "media/b8050d912d0c.1080.mp4",
@@ -2731,7 +2731,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_mayo.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "what happened at work, mayo?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -2744,7 +2744,7 @@
    "feedback_at": "",
    "slug": "fn4mayo",
    "dupes": [],
-   "updated_at": "2026-12-26T02:18:55-05:00",
+   "updated_at": "2026-12-30T18:22:27-05:00",
    "vid": "4fc71143031a",
    "state": "yes",
    "media": "media/4fc71143031a.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 792,
-  "clip_id": "2026-12-24_fortnite/fn4_gangster.mp4",
+  "id": 795,
+  "clip_id": "2026-12-24_fortnite/fn4_icarly.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-30T13:24:44-05:00",
+  "ts": "2026-12-30T18:22:27-05:00",
   "undone": 0,
   "meta": ""
  }
