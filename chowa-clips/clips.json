@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T01:45:50+00:00",
+ "generated": "2026-12-30T05:19:48+00:00",
  "clips": [
   {
    "id": "2026-12-28_seaofthieves/s28_mvp.mp4",
@@ -6955,38 +6955,22 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-29",
+  "today": "2026-12-30",
   "today_count": 0,
   "today_met": false,
-  "current": 1,
+  "current": 0,
   "best": 2,
-  "cycle_progress": 1,
+  "cycle_progress": 0,
   "reward_days": 7,
-  "days_to_reward": 6,
+  "days_to_reward": 7,
   "cycle_days": [
-   {
-    "date": "2026-12-28",
-    "dow": "M",
-    "count": 41,
-    "met": true,
-    "today": false,
-    "future": false
-   },
-   {
-    "date": "2026-12-29",
-    "dow": "T",
-    "count": 0,
-    "met": false,
-    "today": true,
-    "future": false
-   },
    {
     "date": "2026-12-30",
     "dow": "W",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2026-12-31",
@@ -7019,16 +7003,25 @@
     "met": false,
     "today": false,
     "future": true
+   },
+   {
+    "date": "2027-01-04",
+    "dow": "M",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
+   },
+   {
+    "date": "2027-01-05",
+    "dow": "T",
+    "count": 0,
+    "met": false,
+    "today": false,
+    "future": true
    }
   ],
   "last7": [
-   {
-    "date": "2026-12-23",
-    "dow": "Wed",
-    "count": 0,
-    "met": false,
-    "today": false
-   },
    {
     "date": "2026-12-24",
     "dow": "Thu",
@@ -7067,6 +7060,13 @@
    {
     "date": "2026-12-29",
     "dow": "Tue",
+    "count": 0,
+    "met": false,
+    "today": false
+   },
+   {
+    "date": "2026-12-30",
+    "dow": "Wed",
     "count": 0,
     "met": false,
     "today": true
