@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T01:41:21+00:00",
+ "generated": "2026-12-31T05:18:33+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -7630,9 +7630,9 @@
  "streak": {
   "goal": 3,
   "timezone": "America/Toronto",
-  "today": "2026-12-30",
-  "today_count": 13,
-  "today_met": true,
+  "today": "2026-12-31",
+  "today_count": 0,
+  "today_met": false,
   "current": 1,
   "best": 2,
   "cycle_progress": 1,
@@ -7644,7 +7644,7 @@
     "dow": "W",
     "count": 13,
     "met": true,
-    "today": true,
+    "today": false,
     "future": false
    },
    {
@@ -7652,8 +7652,8 @@
     "dow": "T",
     "count": 0,
     "met": false,
-    "today": false,
-    "future": true
+    "today": true,
+    "future": false
    },
    {
     "date": "2027-01-01",
@@ -7698,13 +7698,6 @@
   ],
   "last7": [
    {
-    "date": "2026-12-24",
-    "dow": "Thu",
-    "count": 5,
-    "met": true,
-    "today": false
-   },
-   {
     "date": "2026-12-25",
     "dow": "Fri",
     "count": 0,
@@ -7744,6 +7737,13 @@
     "dow": "Wed",
     "count": 13,
     "met": true,
+    "today": false
+   },
+   {
+    "date": "2026-12-31",
+    "dow": "Thu",
+    "count": 0,
+    "met": false,
     "today": true
    }
   ],
