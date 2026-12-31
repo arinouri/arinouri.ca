@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T23:47:14+00:00",
+ "generated": "2026-12-31T01:41:21+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -1881,7 +1881,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_dude.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "we would think you're a dude",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -1894,7 +1894,7 @@
    "feedback_at": "",
    "slug": "fn4dude",
    "dupes": [],
-   "updated_at": "2026-12-26T01:46:48-05:00",
+   "updated_at": "2026-12-30T20:19:44-05:00",
    "vid": "673694ba78ff",
    "state": "yes",
    "media": "media/673694ba78ff.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 795,
-  "clip_id": "2026-12-24_fortnite/fn4_icarly.mp4",
+  "id": 796,
+  "clip_id": "2026-12-24_fortnite/fn4_dude.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-30T18:22:27-05:00",
+  "ts": "2026-12-30T20:19:44-05:00",
   "undone": 0,
   "meta": ""
  }
