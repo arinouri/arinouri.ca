@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T16:46:10+00:00",
+ "generated": "2026-12-31T20:20:03+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -2606,7 +2606,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_panda.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i know that i look the most like the panda",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -2619,7 +2619,7 @@
    "feedback_at": "",
    "slug": "fn4panda",
    "dupes": [],
-   "updated_at": "2026-12-26T02:18:55-05:00",
+   "updated_at": "2026-12-31T15:19:08-05:00",
    "vid": "40fc892e6e4a",
    "state": "yes",
    "media": "media/40fc892e6e4a.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 797,
-  "clip_id": "2026-12-24_fortnite/fn4_roster.mp4",
+  "id": 798,
+  "clip_id": "2026-12-24_fortnite/fn4_panda.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-31T11:23:11-05:00",
+  "ts": "2026-12-31T15:19:08-05:00",
   "undone": 0,
   "meta": ""
  }
