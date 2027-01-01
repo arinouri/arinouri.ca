@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:47:14+00:00",
+ "generated": "2027-01-01T23:46:13+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -731,7 +731,7 @@
    "folder": "2026-12-28_seaofthieves",
    "file": "s28_jordan.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i am michael b. jordan",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -744,7 +744,7 @@
    "feedback_at": "",
    "slug": "s28jordan",
    "dupes": [],
-   "updated_at": "2026-12-28T16:47:38-05:00",
+   "updated_at": "2027-01-01T18:17:36-05:00",
    "vid": "b44b92a2a420",
    "state": "yes",
    "media": "media/b44b92a2a420.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 803,
-  "clip_id": "2026-12-24_fortnite/fn4_streak.mp4",
+  "id": 804,
+  "clip_id": "2026-12-28_seaofthieves/s28_jordan.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2027-01-01T15:18:18-05:00",
+  "ts": "2027-01-01T18:17:36-05:00",
   "undone": 0,
   "meta": ""
  }
