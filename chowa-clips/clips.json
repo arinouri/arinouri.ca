@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T16:50:00+00:00",
+ "generated": "2027-01-01T20:47:14+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -2006,7 +2006,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_streak.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "if you don't, then a family member passes away",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -2019,7 +2019,7 @@
    "feedback_at": "",
    "slug": "fn4streak",
    "dupes": [],
-   "updated_at": "2026-12-26T01:48:50-05:00",
+   "updated_at": "2027-01-01T15:18:18-05:00",
    "vid": "2ebec87ab64c",
    "state": "yes",
    "media": "media/2ebec87ab64c.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 802,
-  "clip_id": "2026-12-24_fortnite/fn4_ketchup.mp4",
+  "id": 803,
+  "clip_id": "2026-12-24_fortnite/fn4_streak.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2027-01-01T11:25:47-05:00",
+  "ts": "2027-01-01T15:18:18-05:00",
   "undone": 0,
   "meta": ""
  }
