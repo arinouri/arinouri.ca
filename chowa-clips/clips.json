@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T23:42:10+00:00",
+ "generated": "2027-01-01T01:45:12+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -681,7 +681,7 @@
    "folder": "2026-12-28_seaofthieves",
    "file": "s28_mvp.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "don't insult the goat",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -694,7 +694,7 @@
    "feedback_at": "",
    "slug": "s28mvp",
    "dupes": [],
-   "updated_at": "2026-12-28T16:47:38-05:00",
+   "updated_at": "2026-12-31T20:19:37-05:00",
    "vid": "f24717f908ce",
    "state": "yes",
    "media": "media/f24717f908ce.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 800,
-  "clip_id": "2026-12-28_seaofthieves/s28_nerf.mp4",
+  "id": 801,
+  "clip_id": "2026-12-28_seaofthieves/s28_mvp.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-31T18:22:13-05:00",
+  "ts": "2026-12-31T20:19:37-05:00",
   "undone": 0,
   "meta": ""
  }
