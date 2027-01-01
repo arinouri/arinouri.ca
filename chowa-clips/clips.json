@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T05:19:45+00:00",
+ "generated": "2027-01-01T16:50:00+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -2806,7 +2806,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_ketchup.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i have a thing to pick with you, boy",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -2819,7 +2819,7 @@
    "feedback_at": "",
    "slug": "fn4ketchup",
    "dupes": [],
-   "updated_at": "2026-12-26T02:18:55-05:00",
+   "updated_at": "2027-01-01T11:25:47-05:00",
    "vid": "eb5de83af6db",
    "state": "yes",
    "media": "media/eb5de83af6db.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 801,
-  "clip_id": "2026-12-28_seaofthieves/s28_mvp.mp4",
+  "id": 802,
+  "clip_id": "2026-12-24_fortnite/fn4_ketchup.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2026-12-31T20:19:37-05:00",
+  "ts": "2027-01-01T11:25:47-05:00",
   "undone": 0,
   "meta": ""
  }
