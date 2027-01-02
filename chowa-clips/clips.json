@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T05:13:00+00:00",
+ "generated": "2027-01-02T16:49:49+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
@@ -2181,7 +2181,7 @@
    "folder": "2026-12-24_fortnite",
    "file": "fn4_potter.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "harry potter look?",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -2194,7 +2194,7 @@
    "feedback_at": "",
    "slug": "fn4potter",
    "dupes": [],
-   "updated_at": "2026-12-26T01:52:22-05:00",
+   "updated_at": "2027-01-02T11:24:04-05:00",
    "vid": "048037749ae5",
    "state": "yes",
    "media": "media/048037749ae5.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 806,
-  "clip_id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
+  "id": 807,
+  "clip_id": "2026-12-24_fortnite/fn4_potter.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2027-01-01T20:23:02-05:00",
+  "ts": "2027-01-02T11:24:04-05:00",
   "undone": 0,
   "meta": ""
  }
