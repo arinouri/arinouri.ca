@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T23:46:13+00:00",
+ "generated": "2027-01-02T01:46:35+00:00",
  "clips": [
   {
    "id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
    "folder": "2026-12-30_shiftatmidnight",
    "file": "s30_marvel.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "well, it was the real marvel rivals",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #fortnite",
@@ -19,7 +19,7 @@
    "feedback_at": "",
    "slug": "s30marvel",
    "dupes": [],
-   "updated_at": "2026-12-30T01:04:52-05:00",
+   "updated_at": "2027-01-01T20:23:02-05:00",
    "vid": "b2aff31f28d0",
    "state": "yes",
    "media": "media/b2aff31f28d0.1080.mp4",
@@ -756,7 +756,7 @@
    "folder": "2026-12-28_seaofthieves",
    "file": "s28_dropped.mp4",
    "kind": "short",
-   "status": "approved",
+   "status": "posted",
    "title": "i think you dropped me as a baby",
    "caption": "",
    "hashtags": "#chowaobby #twitchclips #funny #streamer #seaofthieves",
@@ -769,7 +769,7 @@
    "feedback_at": "",
    "slug": "s28dropped",
    "dupes": [],
-   "updated_at": "2026-12-28T16:47:38-05:00",
+   "updated_at": "2027-01-01T20:23:02-05:00",
    "vid": "d355af64b4d0",
    "state": "yes",
    "media": "media/d355af64b4d0.1080.mp4",
@@ -7766,11 +7766,11 @@
   "recut: trim end"
  ],
  "last_action": {
-  "id": 804,
-  "clip_id": "2026-12-28_seaofthieves/s28_jordan.mp4",
+  "id": 806,
+  "clip_id": "2026-12-30_shiftatmidnight/s30_marvel.mp4",
   "prev_status": "approved",
   "new_status": "posted",
-  "ts": "2027-01-01T18:17:36-05:00",
+  "ts": "2027-01-01T20:23:02-05:00",
   "undone": 0,
   "meta": ""
  }
